@@ -92,16 +92,22 @@ jobs:
               --notes "$NOTES"
           fi
 
-      - name: Create update pull request
+      # Reuse one fixed branch so every new CEF release force-updates the same
+      # PR instead of opening a new one per version.
+      - name: Create or update CEF update pull request
+        id: cpr
         if: steps.versions.outputs.changed == 'true'
         uses: peter-evans/create-pull-request@v8
         with:
           commit-message: "Update CEF to ${{ steps.versions.outputs.latest }}"
-          branch: "codex/cef-${{ steps.versions.outputs.latest }}"
+          branch: automation/update-cef
           delete-branch: true
-          title: "[codex] Update CEF to ${{ steps.versions.outputs.latest }}"
+          title: "Update CEF to ${{ steps.versions.outputs.latest }}"
           body: |
-            This automated PR updates ChromiumKit's pinned CEF version.
+            This automated PR updates ChromiumKit's pinned CEF version to `${{ steps.versions.outputs.latest }}`.
+
+            The `Update CEF` workflow maintains this single PR on the `automation/update-cef`
+            branch and force-updates it whenever a newer stable CEF release appears.
 
             Updated:
             - `scripts/cef_version.sh`
@@ -115,3 +121,19 @@ jobs:
 
             Release asset:
             - `cef-${{ steps.versions.outputs.latest }}`
+
+      - name: Close superseded per-version CEF pull requests
+        if: steps.versions.outputs.changed == 'true' && steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CURRENT_PR: ${{ steps.cpr.outputs.pull-request-number }}
+        run: |
+          gh pr list --repo "${GITHUB_REPOSITORY}" --state open --limit 200 \
+            --json number,headRefName \
+            --jq '.[] | select(.headRefName | startswith("codex/cef-")) | .number' |
+          while read -r number; do
+            [[ "${number}" == "${CURRENT_PR}" ]] && continue
+            echo "Closing superseded PR #${number}"
+            gh pr close "${number}" --repo "${GITHUB_REPOSITORY}" --delete-branch \
+              --comment "Superseded by #${CURRENT_PR}; the update workflow now maintains a single PR on \`automation/update-cef\`."
+          done

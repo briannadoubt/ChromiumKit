@@ -42,8 +42,6 @@ targets:
       - path: ../../Vendor/CEF/libcef_dll
         excludes:
           - CMakeLists.txt
-          - cpptoc/test
-          - ctocpp/test
           - wrapper/cef_scoped_sandbox_context_mac.mm
     settings:
       base:

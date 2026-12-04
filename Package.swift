@@ -77,8 +77,6 @@ let package = Package(
             path: "Vendor/CEF/libcef_dll",
             exclude: [
                 "CMakeLists.txt",
-                "cpptoc/test",
-                "ctocpp/test",
                 "wrapper/cef_scoped_library_loader_mac.mm",
                 "wrapper/cef_scoped_sandbox_context_mac.mm",
                 "wrapper/libcef_dll_dylib.cc"
