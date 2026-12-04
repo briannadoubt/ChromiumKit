@@ -103,7 +103,9 @@ lipo -info "${ARTIFACT_DIR}/macos-arm64_x86_64/Chromium Embedded Framework.frame
 echo "Building bundled ChromiumKitHelper.app template"
 rm -rf "${HELPER_BUILD_DIR}"
 xcodegen generate --spec "${HELPER_PROJECT_DIR}/project.yml" --project "${HELPER_PROJECT_DIR}" >/dev/null
-xcodebuild \
+mkdir -p "${CACHE_DIR}"
+HELPER_BUILD_LOG="${CACHE_DIR}/helper-build.log"
+if ! xcodebuild \
     -project "${HELPER_PROJECT}" \
     -target ChromiumKitHelper \
     -configuration Debug \
@@ -112,7 +114,13 @@ xcodebuild \
     CODE_SIGNING_ALLOWED=NO \
     SYMROOT="${HELPER_BUILD_DIR}" \
     build \
-    >/dev/null
+    >"${HELPER_BUILD_LOG}" 2>&1; then
+    # Surface compiler/linker diagnostics instead of only "** BUILD FAILED **".
+    echo "error: ChromiumKitHelper build failed; diagnostics from ${HELPER_BUILD_LOG}:" >&2
+    grep -E -A8 'error:|Undefined symbols|warning: .*not found' "${HELPER_BUILD_LOG}" >&2 || true
+    tail -n 40 "${HELPER_BUILD_LOG}" >&2
+    exit 65
+fi
 
 rm -rf "${HELPER_TEMPLATE_APP}"
 ditto "${HELPER_BUILD_DIR}/Debug/ChromiumKitHelper.app" "${HELPER_TEMPLATE_APP}"
