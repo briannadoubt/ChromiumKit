@@ -9,7 +9,7 @@
 // implementations. See the translator.README.txt file in the tools directory
 // for more information.
 //
-// $hash=2fd5ac00fa193e1af800be9652b52b7f24faf3b5$
+// $hash=fb9e6215a7dbe62c7aacf34284381adfabcfd43f$
 //
 
 #ifndef CEF_LIBCEF_DLL_WRAPPER_TYPES_H_
@@ -51,6 +51,7 @@ enum CefWrapperType {
   WT_BUTTON,
   WT_BUTTON_DELEGATE,
   WT_CALLBACK,
+  WT_CAPTURE_BROWSER_WINDOW_CALLBACK,
   WT_CLIENT,
   WT_COMMAND_HANDLER,
   WT_COMMAND_LINE,
@@ -86,6 +87,7 @@ enum CefWrapperType {
   WT_FRAME,
   WT_FRAME_HANDLER,
   WT_IMAGE,
+  WT_INPUT_HANDLER,
   WT_JSDIALOG_CALLBACK,
   WT_JSDIALOG_HANDLER,
   WT_KEYBOARD_HANDLER,

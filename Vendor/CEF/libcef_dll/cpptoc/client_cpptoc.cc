@@ -9,7 +9,7 @@
 // implementations. See the translator.README.txt file in the tools directory
 // for more information.
 //
-// $hash=03c042cc96459c016ae64f4cfcc628e823b74f9e$
+// $hash=b417a9fbf10f8a5f61725e60f694bbd624dc5ac1$
 //
 
 #include "libcef_dll/cpptoc/client_cpptoc.h"
@@ -24,6 +24,7 @@
 #include "libcef_dll/cpptoc/find_handler_cpptoc.h"
 #include "libcef_dll/cpptoc/focus_handler_cpptoc.h"
 #include "libcef_dll/cpptoc/frame_handler_cpptoc.h"
+#include "libcef_dll/cpptoc/input_handler_cpptoc.h"
 #include "libcef_dll/cpptoc/jsdialog_handler_cpptoc.h"
 #include "libcef_dll/cpptoc/keyboard_handler_cpptoc.h"
 #include "libcef_dll/cpptoc/life_span_handler_cpptoc.h"
@@ -383,6 +384,25 @@ client_on_process_message_received(struct _cef_client_t* self,
   return _retval;
 }
 
+#if CEF_API_ADDED(15800)
+struct _cef_input_handler_t* CEF_CALLBACK
+client_get_input_handler(struct _cef_client_t* self) {
+  // AUTO-GENERATED CONTENT - DELETE THIS COMMENT BEFORE MODIFYING
+
+  DCHECK(self);
+  if (!self) {
+    return NULL;
+  }
+
+  // Execute
+  CefRefPtr<CefInputHandler> _retval =
+      CefClientCppToC::Get(self)->GetInputHandler();
+
+  // Return type: refptr_same
+  return CefInputHandlerCppToC_Wrap(_retval);
+}
+#endif  // CEF_API_ADDED(15800)
+
 }  // namespace
 
 // CONSTRUCTOR - Do not edit by hand.
@@ -407,6 +427,9 @@ CefClientCppToC::CefClientCppToC() {
   GetStruct()->get_render_handler = client_get_render_handler;
   GetStruct()->get_request_handler = client_get_request_handler;
   GetStruct()->on_process_message_received = client_on_process_message_received;
+#if CEF_API_ADDED(15800)
+  GetStruct()->get_input_handler = client_get_input_handler;
+#endif
 }
 
 // DESTRUCTOR - Do not edit by hand.

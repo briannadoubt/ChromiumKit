@@ -196,6 +196,12 @@
   E_CPONLY(CEF_ColorSysSurface4) \
   E_CPONLY(CEF_ColorSysSurface5) \
   E_CPONLY(CEF_ColorSysSurfaceNumberedForeground) \
+  /* Material 3 surface container roles, ordered Lowest to Highest. */ \
+  E_CPONLY(CEF_ColorSysSurfaceContainerLowest) \
+  E_CPONLY(CEF_ColorSysSurfaceContainerLow) \
+  E_CPONLY(CEF_ColorSysSurfaceContainer) \
+  E_CPONLY(CEF_ColorSysSurfaceContainerHigh) \
+  E_CPONLY(CEF_ColorSysSurfaceContainerHighest) \
   /* General. */ \
   E_CPONLY(CEF_ColorSysOnSurfaceSecondary) \
   E_CPONLY(CEF_ColorSysOnSurfaceSubtle) \
@@ -697,14 +703,6 @@
   E_CPONLY(CEF_ColorAshSystemUIMenuItemBackgroundSelected) \
   E_CPONLY(CEF_ColorAshSystemUIMenuSeparator) \
   \
-  /* TODO(b/291622042): Delete these colors when Jelly is launched */ \
-  E_CPONLY(CEF_ColorHighlightBorderBorder1) \
-  E_CPONLY(CEF_ColorHighlightBorderBorder2) \
-  E_CPONLY(CEF_ColorHighlightBorderBorder3) \
-  E_CPONLY(CEF_ColorHighlightBorderHighlight1) \
-  E_CPONLY(CEF_ColorHighlightBorderHighlight2) \
-  E_CPONLY(CEF_ColorHighlightBorderHighlight3) \
-  \
   E_CPONLY(CEF_ColorCrosSystemHighlight) \
   E_CPONLY(CEF_ColorCrosSystemHighlightBorder) \
   E_CPONLY(CEF_ColorCrosSystemHighlightBorder1) \
@@ -782,10 +780,29 @@
   E_CPONLY(CEF_ColorAppMenuHighlightPrimary) \
   E_CPONLY(CEF_ColorAppMenuExpandedForegroundDefault) \
   E_CPONLY(CEF_ColorAppMenuExpandedForegroundPrimary) \
+  E_CPONLY(CEF_ColorAppMenuChipBackground) \
+  E_CPONLY(CEF_ColorAppMenuChipBackgroundHovered) \
+  E_CPONLY(CEF_ColorAppMenuChipForeground) \
   E_CPONLY(CEF_ColorAppMenuChipInkDropHover) \
   E_CPONLY(CEF_ColorAppMenuChipInkDropRipple) \
+  E_CPONLY(CEF_ColorAppMenuYourChromeBackground) \
+  E_CPONLY(CEF_ColorAppMenuYourChromeForeground) \
+  E_CPONLY(CEF_ColorAppMenuToolsAndActionsBackground) \
+  E_CPONLY(CEF_ColorAppMenuToolsAndActionsForeground) \
+  E_CPONLY(CEF_ColorAppMenuBlockButtonBackground) \
+  E_CPONLY(CEF_ColorAppMenuBlockButtonBackgroundHovered) \
+  E_CPONLY(CEF_ColorAppMenuBlockButtonBorder) \
+  E_CPONLY(CEF_ColorAppMenuBlockButtonForeground) \
+  E_CPONLY(CEF_ColorAppMenuFooterButtonForeground) \
+  E_CPONLY(CEF_ColorAppMenuFooterButtonForegroundHovered) \
+  E_CPONLY(CEF_ColorAppMenuFooterButtonBackgroundHovered) \
+  E_CPONLY(CEF_ColorAppMenuZoomButtonBackground) \
+  E_CPONLY(CEF_ColorAppMenuZoomButtonHover) \
+  E_CPONLY(CEF_ColorAppMenuZoomSeparator) \
   /* Actor UI colors.*/ \
+  E_CPONLY(CEF_ColorActorUiHandoffButtonBackground) \
   E_CPONLY(CEF_ColorActorUiHandoffButtonBorder) \
+  E_CPONLY(CEF_ColorActorUiHandoffButtonForeground) \
   E_CPONLY(CEF_ColorActorUiOverlayBorder) \
   E_CPONLY(CEF_ColorActorUiOverlayBorderGlow) \
   E_CPONLY(CEF_ColorActorUiScrimStart) \
@@ -816,8 +833,18 @@
   E_CPONLY(CEF_ColorAvatarButtonNormalRipple) \
   E_CPONLY(CEF_ColorAvatarStroke) \
   E_CPONLY(CEF_ColorAvatarFillForContrast) \
-  E_CPONLY(CEF_ColorAiSubscriptionRingGradientStart) \
-  E_CPONLY(CEF_ColorAiSubscriptionRingGradientEnd) \
+  E_CPONLY(CEF_ColorAvatarRingGradientStart) \
+  E_CPONLY(CEF_ColorAvatarRingGradientEnd) \
+  E_CPONLY(CEF_ColorAvatarBadgeWaveBase0) \
+  E_CPONLY(CEF_ColorAvatarBadgeWaveBase1) \
+  E_CPONLY(CEF_ColorAvatarBadgeWaveBase2) \
+  E_CPONLY(CEF_ColorAvatarBadgeWaveBase3) \
+  E_CPONLY(CEF_ColorAvatarBadgeWaveOverlay0) \
+  E_CPONLY(CEF_ColorAvatarBadgeWaveOverlay1) \
+  E_CPONLY(CEF_ColorAvatarBadgeWaveOverlay2) \
+  E_CPONLY(CEF_ColorAvatarBadgeWaveOverlay3) \
+  E_CPONLY(CEF_ColorAvatarBadgeShadow) \
+  E_CPONLY(CEF_ColorAvatarBadgeBackground) \
   /* Bookmark Manager page colors. */ \
   E_CPONLY(CEF_ColorBookmarkManagerItemBackgroundSelected) \
   E_CPONLY(CEF_ColorBookmarkManagerItemOutline) \
@@ -978,14 +1005,23 @@
   E_CPONLY(CEF_ColorInfoBarButtonIconHovered) \
   E_CPONLY(CEF_ColorInfoBarContentAreaSeparator) \
   E_CPONLY(CEF_ColorInfoBarForeground) \
+  E_CPONLY(CEF_ColorInfoBarQueuedCountPillBackground) \
+  E_CPONLY(CEF_ColorInfoBarQueuedCountPillForeground) \
   /* There is also a CEF_ColorInfoBarIcon in /ui/color/color_id.h */ \
   /* Intent Picker colors. */ \
   E_CPONLY(CEF_ColorIntentPickerItemBackgroundHovered) \
   E_CPONLY(CEF_ColorIntentPickerItemBackgroundSelected) \
+  /* Isolated Tab Page colors. */ \
+  E_CPONLY(CEF_ColorIsolatedTabPageBackground) \
+  E_CPONLY(CEF_ColorIsolatedTabPageCardBackground) \
+  E_CPONLY(CEF_ColorIsolatedTabPageLink) \
+  E_CPONLY(CEF_ColorIsolatedTabPageNoticeBorder) \
+  E_CPONLY(CEF_ColorIsolatedTabPageNoticeIcon) \
   /* Glic colors */ \
   E_CPONLY(CEF_ColorGlicBackground) \
   E_CPONLY(CEF_ColorGlicModalBackground) \
   E_CPONLY(CEF_ColorGlicModalForeground) \
+  E_CPONLY(CEF_ColorGlicPlaceholderElem) \
   E_CPONLY(CEF_ColorGlicActiveTabUnderlineGradient1) \
   E_CPONLY(CEF_ColorGlicActiveTabUnderlineGradient2) \
   E_CPONLY(CEF_ColorGlicActiveTabUnderlineGradient3) \
@@ -1031,7 +1067,11 @@
   E_CPONLY(CEF_ColorNewTabButtonInkDropFrameInactive) \
   E_CPONLY(CEF_ColorTabStripComboButtonSeparator) \
   E_CPONLY(CEF_ColorTabStripControlButtonInkDrop) \
+  E_CPONLY(CEF_ColorTabStripControlButtonInkDropFrameInactive) \
   E_CPONLY(CEF_ColorTabStripControlButtonInkDropRipple) \
+  E_CPONLY(CEF_ColorTabStripControlButtonInkDropRippleFrameInactive) \
+  E_CPONLY(CEF_ColorTabStripScrollButtonBackground) \
+  E_CPONLY(CEF_ColorTabStripScrollButtonIcon) \
   /* New tab button colors for ChromeRefresh.*/ \
   /* TODO (crbug.com/40883407) remove when theming works */ \
   E_CPONLY(CEF_ColorNewTabButtonCRForegroundFrameActive) \
@@ -1046,6 +1086,7 @@
   E_CPONLY(CEF_ColorNewTabPageActiveBackground) \
   E_CPONLY(CEF_ColorNewTabPageAddShortcutBackground) \
   E_CPONLY(CEF_ColorNewTabPageAddShortcutForeground) \
+  E_CPONLY(CEF_ColorNewTabPageAddShortcutBackgroundHovered) \
   E_CPONLY(CEF_ColorNewTabPageAttributionForeground) \
   E_CPONLY(CEF_ColorNewTabPageBackground) \
   E_CPONLY(CEF_ColorNewTabPageBackgroundOverride) \
@@ -1059,7 +1100,8 @@
   E_CPONLY(CEF_ColorNewTabPageActionChipTextTitle) \
   E_CPONLY(CEF_ColorNewTabPageActionChipDeepSearchIcon) \
   E_CPONLY(CEF_ColorNewTabPageThreadsRailBackground) \
-  E_CPONLY(CEF_ColorNewTabPageThreadsRailIconButton) \
+  E_CPONLY(CEF_ColorNewTabPageThreadsRailPrimaryFont) \
+  E_CPONLY(CEF_ColorNewTabPageThreadsRailHoverBackground) \
   E_CPONLY(CEF_ColorNewTabPageChipBackground) \
   E_CPONLY(CEF_ColorNewTabPageChipForeground) \
   E_CPONLY(CEF_ColorNewTabPageComposeboxSubmitButtonBackground) \
@@ -1067,6 +1109,7 @@
   E_CPONLY(CEF_ColorComposeboxFileChipSpinner) \
   E_CPONLY(CEF_ColorComposeboxFont) \
   E_CPONLY(CEF_ColorComposeboxFontLight) \
+  E_CPONLY(CEF_ColorComposeboxGhostCardBackground) \
   E_CPONLY(CEF_ColorComposeboxCancelButton) \
   E_CPONLY(CEF_ColorComposeboxCancelButtonLight) \
   E_CPONLY(CEF_ColorComposeboxErrorScrimBackground) \
@@ -1086,7 +1129,6 @@
   E_CPONLY(CEF_ColorComposeboxTypeAhead) \
   E_CPONLY(CEF_ColorComposeboxTypeAheadChip) \
   E_CPONLY(CEF_ColorComposeboxUploadButton) \
-  E_CPONLY(CEF_ColorComposeboxUploadButtonDisabled) \
   E_CPONLY(CEF_ColorComposeboxFileChipBackground) \
   E_CPONLY(CEF_ColorComposeboxFileChipFaviconBackground) \
   E_CPONLY(CEF_ColorComposeboxFileChipText) \
@@ -1104,6 +1146,8 @@
   E_CPONLY(CEF_ColorComposeboxLink) \
   E_CPONLY(CEF_ColorComposeboxToolChipBackground) \
   E_CPONLY(CEF_ColorComposeboxVoiceButtonHoverBackground) \
+  E_CPONLY(CEF_ColorComposeboxAimChipHoverBackground) \
+  E_CPONLY(CEF_ColorComposeboxAimChipHoverText) \
   E_CPONLY(CEF_ColorNewTabPageCommonInputPlaceholder) \
   E_CPONLY(CEF_ColorNewTabPageControlBackgroundHovered) \
   E_CPONLY(CEF_ColorNewTabPageControlBackgroundSelected) \
@@ -1267,6 +1311,11 @@
   E_CPONLY(CEF_ColorOmniboxSelectionForeground) \
   E_CPONLY(CEF_ColorOmniboxText) \
   E_CPONLY(CEF_ColorOmniboxTextDimmed) \
+  /* Organizer Panel colors. */ \
+  E_CPONLY(CEF_ColorOrganizerPanelBackground) \
+  E_CPONLY(CEF_ColorOrganizerPanelDivider) \
+  E_CPONLY(CEF_ColorOrganizerPanelForeground) \
+  E_CPONLY(CEF_ColorOrganizerPanelForegroundSubtle) \
   /* Page Info colors */ \
   E_CPONLY(CEF_ColorPageInfoChosenObjectDeleteButtonIcon) \
   E_CPONLY(CEF_ColorPageInfoChosenObjectDeleteButtonIconDisabled) \
@@ -1341,15 +1390,6 @@
   E_CPONLY(CEF_ColorProfileMenuPromoButtonsBackground) \
   /* Profiles colors. */ \
   E_CPONLY(CEF_ColorProfilesReauthDialogBorder) \
-  /* Projects Panel colors. */ \
-  E_CPONLY(CEF_ColorProjectsPanelBackground) \
-  E_CPONLY(CEF_ColorProjectsPanelButtonDisabledIcon) \
-  E_CPONLY(CEF_ColorProjectsPanelButtonHoverBackground) \
-  E_CPONLY(CEF_ColorProjectsPanelButtonIcon) \
-  E_CPONLY(CEF_ColorProjectsPanelListsSeparator) \
-  E_CPONLY(CEF_ColorProjectsPanelNoTabGroupsText) \
-  E_CPONLY(CEF_ColorProjectsPanelTabGroupsDragPlaceholder) \
-  E_CPONLY(CEF_ColorProjectsPanelTabGroupsDropIndicator) \
   /* PWA colors. */ \
   E_CPONLY(CEF_ColorPwaBackground) \
   E_CPONLY(CEF_ColorPwaMenuButtonIcon) \
@@ -1466,6 +1506,11 @@
   E_CPONLY(CEF_ColorReadAnythingPreviousReadAloudHighlightHighContrast) \
   E_CPONLY(CEF_ColorReadAnythingPreviousReadAloudHighlightLowContrastLight) \
   E_CPONLY(CEF_ColorReadAnythingPreviousReadAloudHighlightLowContrastDark) \
+  E_CPONLY(CEF_ColorReadAnythingAiPlaybackBackground) \
+  E_CPONLY(CEF_ColorReadAnythingAiPlaybackHoverBackground) \
+  E_CPONLY(CEF_ColorReadAnythingAiPlaybackIcon) \
+  E_CPONLY(CEF_ColorReadAnythingAiPlaybackActiveBackground) \
+  E_CPONLY(CEF_ColorReadAnythingAiPlaybackActiveIcon) \
   E_CPONLY(CEF_ColorReadAnythingAudioPlayerBackground) \
   E_CPONLY(CEF_ColorReadAnythingAudioPlayerBackgroundBlue) \
   E_CPONLY(CEF_ColorReadAnythingAudioPlayerBackgroundDark) \
@@ -1587,6 +1632,16 @@
   E_CPONLY(CEF_ColorSettingsColumnedSectionDescriptionHeader) \
   /* Settings info card colors. */ \
   E_CPONLY(CEF_ColorSettingsInfoCardBackground) \
+  /* Settings page colors. */ \
+  E_CPONLY(CEF_ColorSettingsNavMenuItemBackground) \
+  E_CPONLY(CEF_ColorSettingsNavMenuItemForeground) \
+  E_CPONLY(CEF_ColorSettingsNavMenuItemForegroundSelected) \
+  E_CPONLY(CEF_ColorSettingsNavMenuItemIcon) \
+  E_CPONLY(CEF_ColorSettingsWebuiPageBackground) \
+  E_CPONLY(CEF_ColorSettingsTitleText) \
+  E_CPONLY(CEF_ColorSettingsSectionBackground) \
+  E_CPONLY(CEF_ColorSettingsRowBackgroundHovered) \
+  E_CPONLY(CEF_ColorSettingsRowBackgroundActive) \
   /* Share-this-tab dialog colors. */ \
   E_CPONLY(CEF_ColorShareThisTabAudioToggleBackground) \
   E_CPONLY(CEF_ColorShareThisTabSourceViewBorder) \
@@ -1716,6 +1771,8 @@
   E_CPONLY(CEF_ColorTabForegroundActiveFrameInactive) \
   E_CPONLY(CEF_ColorTabForegroundInactiveFrameActive) \
   E_CPONLY(CEF_ColorTabForegroundInactiveFrameInactive) \
+  E_CPONLY(CEF_ColorTabForegroundInactiveHoverFrameActive) \
+  E_CPONLY(CEF_ColorTabForegroundInactiveHoverFrameInactive) \
   E_CPONLY(CEF_ColorTabDividerFrameActive) \
   E_CPONLY(CEF_ColorTabDividerFrameInactive) \
   E_CPONLY(CEF_ColorTabHoverCardBackground) \
@@ -1861,6 +1918,7 @@
   E_CPONLY(CEF_ColorToolbarSeparator) \
   E_CPONLY(CEF_ColorToolbarActionItemEngaged) \
   E_CPONLY(CEF_ColorToolbarSeparatorDefault) \
+  E_CPONLY(CEF_ColorToolbarSearchFieldTextColor) \
   E_CPONLY(CEF_ColorToolbarText) \
   E_CPONLY(CEF_ColorToolbarTextDefault) \
   E_CPONLY(CEF_ColorToolbarTextDisabled) \
@@ -1918,6 +1976,13 @@
     E_CPONLY(CEF_ColorCaptionForegroundInactive) \
     /* Tab search caption button colors. */ \
     E_CPONLY(CEF_ColorTabSearchCaptionButtonFocusRing)
+#elif defined(OS_ANDROID)
+#define CHROME_PLATFORM_SPECIFIC_COLOR_IDS \
+    /* History colors. */ \
+    E_CPONLY(CEF_ColorHistoryPageCardBackground) \
+    E_CPONLY(CEF_ColorHistoryPageMenuBackground) \
+    E_CPONLY(CEF_ColorHistoryPageSearchFieldBackground) \
+    E_CPONLY(CEF_ColorHistoryPageSelectionToolbarBackground)
 #else
 #define CHROME_PLATFORM_SPECIFIC_COLOR_IDS
 #endif  // defined(OS_WIN)
