@@ -94,6 +94,8 @@ set(LIBCEF_CPPTOC_SRCS
   cpptoc/focus_handler_cpptoc.h
   cpptoc/frame_handler_cpptoc.cc
   cpptoc/frame_handler_cpptoc.h
+  cpptoc/input_handler_cpptoc.cc
+  cpptoc/input_handler_cpptoc.h
   cpptoc/jsdialog_handler_cpptoc.cc
   cpptoc/jsdialog_handler_cpptoc.h
   cpptoc/keyboard_handler_cpptoc.cc
@@ -182,6 +184,8 @@ set(LIBCEF_CPPTOC_TEST_SRCS
   cpptoc/test/api_version_test_scoped_client_child_v2_cpptoc.h
   cpptoc/test/api_version_test_scoped_client_cpptoc.cc
   cpptoc/test/api_version_test_scoped_client_cpptoc.h
+  cpptoc/test/capture_browser_window_callback_cpptoc.cc
+  cpptoc/test/capture_browser_window_callback_cpptoc.h
   cpptoc/test/test_server_handler_cpptoc.cc
   cpptoc/test/test_server_handler_cpptoc.h
   cpptoc/test/translator_test_ref_ptr_client_child_cpptoc.cc
@@ -476,6 +480,8 @@ set(LIBCEF_INCLUDE_SRCS
   ../include/cef_i18n_util.h
   ../include/cef_id_mappers.h
   ../include/cef_image.h
+  ../include/cef_input_event_utils.h
+  ../include/cef_input_handler.h
   ../include/cef_jsdialog_handler.h
   ../include/cef_keyboard_handler.h
   ../include/cef_life_span_handler.h
@@ -570,6 +576,8 @@ set(LIBCEF_INCLUDE_BASE_INTERNAL_SRCS
   ../include/base/internal/cef_callback_internal.h
   ../include/base/internal/cef_callback_tags.h
   ../include/base/internal/cef_color_id_macros.inc
+  ../include/base/internal/cef_dom_code_data.inc
+  ../include/base/internal/cef_dom_key_data.inc
   ../include/base/internal/cef_lock_impl.h
   ../include/base/internal/cef_thread_checker_impl.h
   )
@@ -606,6 +614,8 @@ set(LIBCEF_INCLUDE_CAPI_SRCS
   ../include/capi/cef_frame_handler_capi.h
   ../include/capi/cef_i18n_util_capi.h
   ../include/capi/cef_image_capi.h
+  ../include/capi/cef_input_event_utils_capi.h
+  ../include/capi/cef_input_handler_capi.h
   ../include/capi/cef_jsdialog_handler_capi.h
   ../include/capi/cef_keyboard_handler_capi.h
   ../include/capi/cef_life_span_handler_capi.h
@@ -712,6 +722,8 @@ set(LIBCEF_INCLUDE_INTERNAL_SRCS
   ../include/internal/cef_types_component.h
   ../include/internal/cef_types_content_settings.h
   ../include/internal/cef_types_geometry.h
+  ../include/internal/cef_types_input.h
+  ../include/internal/cef_types_keyboard_codes.h
   ../include/internal/cef_types_osr.h
   ../include/internal/cef_types_runtime.h
   ../include/internal/cef_types_wrappers.h

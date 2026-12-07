@@ -12,9 +12,11 @@
 		008A04565B6939F3FEEAD2C0 /* cef_xml_object.cc in Sources */ = {isa = PBXBuildFile; fileRef = D02B6AC9C742D0845800DA0F /* cef_xml_object.cc */; };
 		00B8E7A2B1CFFA2973E1833E /* command_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = E90CD5406B35B71211F09717 /* command_handler_cpptoc.cc */; };
 		00F1022733950FC67CEE6DC9 /* download_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 098612971176735049547414 /* download_handler_cpptoc.h */; };
+		02D4E264309031B53F0B4494 /* translator_test_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 22D4421CBD2E68918898606A /* translator_test_ctocpp.cc */; };
 		035B41236E5F55DD648B02E9 /* v8_interceptor_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 0B966F88204BE81771C092A2 /* v8_interceptor_cpptoc.h */; };
 		039B88275F9ECA045574FF74 /* domdocument_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 84718DBEFDC57043887F9E58 /* domdocument_ctocpp.cc */; };
 		039CEB3585A547254B006D35 /* before_download_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6B580E029153D0FA1A4928D7 /* before_download_callback_ctocpp.cc */; };
+		03B9B8E690EFE65C181E2DA9 /* api_version_test_scoped_client_child_v2_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 0AC2114660702B0F3C449FA9 /* api_version_test_scoped_client_child_v2_cpptoc.h */; };
 		03EEC4E7633287EBAD13C90F /* panel_delegate_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = BC695D041C37FCD7170E4231 /* panel_delegate_cpptoc.cc */; };
 		045671AA8FC98249EDF9A3D1 /* read_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = D42006C85297960B0633EC61 /* read_handler_cpptoc.cc */; };
 		046B53FA10B20914ED5CD4AE /* cef_scoped_library_loader_mac.mm in Sources */ = {isa = PBXBuildFile; fileRef = F8954A40C6D6E7C53FCEAF0E /* cef_scoped_library_loader_mac.mm */; };
@@ -23,10 +25,14 @@
 		0646A5C39B323FD0DA7636A0 /* v8_interceptor_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 760026296A7688BFC85E5E5A /* v8_interceptor_cpptoc.cc */; };
 		06AD356CEC73FC396813C2BA /* dialog_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = AE2F1B4E1C3CDC345ADC77CC /* dialog_handler_cpptoc.h */; };
 		06AFEA79AFC280A017DBDDD7 /* media_sink_device_info_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0A279F0743566F3114C4E686 /* media_sink_device_info_callback_cpptoc.cc */; };
+		06CCDED3D74A632E41993B19 /* api_version_test_scoped_client_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5296C05DF1A1B01EF45D7CD7 /* api_version_test_scoped_client_cpptoc.h */; };
 		07A20CBF1EBE191FE5F49B79 /* media_sink_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = D2F01BCAAFA986FE7A895A44 /* media_sink_ctocpp.cc */; };
 		07BA69A67B65DDA890CE0338 /* base_ref_counted_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 21CF64A347048B9C8DFA8B93 /* base_ref_counted_cpptoc.h */; };
 		087C0605567A48A625295F86 /* cef_lock_impl.cc in Sources */ = {isa = PBXBuildFile; fileRef = AE08CE8CE7EA2E29DBED2D54 /* cef_lock_impl.cc */; };
+		08A123401D7A1917E49CE475 /* api_version_test_scoped_client_child_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 275CDC5B05B0943C3B5211A2 /* api_version_test_scoped_client_child_cpptoc.cc */; };
 		0AF505A85FF35EA430970D09 /* app_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 10E9B4DCA7E20E5B2F4F752C /* app_cpptoc.cc */; };
+		0B1905CE5AFF3AB239E274BB /* api_version_test_scoped_library_child_child_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3CD7E43E65B854118A8B433F /* api_version_test_scoped_library_child_child_ctocpp.h */; };
+		0B2C254A485081BC811E17C3 /* translator_test_ref_ptr_client_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 67A7E89272E9DAE09A9FC38D /* translator_test_ref_ptr_client_cpptoc.h */; };
 		0C913DFE6EF1BCD574A01829 /* cef_logging.cc in Sources */ = {isa = PBXBuildFile; fileRef = 677E1A733AF205A3B47FB4E0 /* cef_logging.cc */; };
 		0CA1FF6AD59EA5B727863557 /* navigation_entry_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 68F19179F3E0BDECF24809C8 /* navigation_entry_ctocpp.cc */; };
 		0ED26FF6A80F2908931F2043 /* v8_stack_trace_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 825C55D88620111908FA47B3 /* v8_stack_trace_ctocpp.h */; };
@@ -39,32 +45,41 @@
 		12999537514463DD540BBDE0 /* command_line_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = C5BE387C9C5436DCF6CB9768 /* command_line_ctocpp.h */; };
 		13B26ABF70161933EB5D48A2 /* waitable_event_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3BC95DE92B2F8C4B3914FA96 /* waitable_event_ctocpp.cc */; };
 		13B801D428BE6A8EF98B6C4F /* download_item_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = F88C753B4F5D23BCC08D9255 /* download_item_ctocpp.h */; };
+		13FC7B8D2FC21C93AF9CB0E0 /* translator_test_scoped_client_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9A4EFF691E6D0E8F8C6C6581 /* translator_test_scoped_client_cpptoc.h */; };
 		149BFE8CC575A8467313ECBA /* browser_view_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = AB7E677D48BE6F8ECAE19EBA /* browser_view_ctocpp.cc */; };
 		14A101F143C898477867D152 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 934672DD7F2A047525A4D9BB /* Foundation.framework */; };
 		14A6CD66660AB67BD64833CD /* libCEFHelperSupport.a in Frameworks */ = {isa = PBXBuildFile; fileRef = F61D97AC3D0507FE9D0131BD /* libCEFHelperSupport.a */; };
 		15A980D01C3FADC5DF1AF328 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 934672DD7F2A047525A4D9BB /* Foundation.framework */; };
 		15DAD75EA6C4010A991C65DF /* permission_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 232938AA1779642F1528DEE8 /* permission_handler_cpptoc.h */; };
+		1687E3EB2FC3125F680E26D9 /* translator_test_ref_ptr_library_child_child_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 015EE79D1ED2263A085BF0B3 /* translator_test_ref_ptr_library_child_child_ctocpp.cc */; };
 		17C3A7787F83266C6FBD9B66 /* urlrequest_client_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 44AFBD1EC47D899380EC1C51 /* urlrequest_client_cpptoc.cc */; };
 		18CBE5321F5D2360AB3F1D14 /* print_dialog_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 15459EF100D50ECE6DDAF430 /* print_dialog_callback_ctocpp.h */; };
 		1986B5BB99CA0F74A75B90DA /* domvisitor_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 84BC0B896D7556FCE8DD9B75 /* domvisitor_cpptoc.cc */; };
 		19D5ABC2A443E62EDD1E28FC /* download_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = F52685BEE117EEC1C6CFF9D3 /* download_handler_cpptoc.cc */; };
 		1A00247DB3E072BAED9F41A3 /* request_context_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 112C2688834626DD351DB68F /* request_context_ctocpp.h */; };
+		1A812E161E2BE06FD3633993 /* translator_test_scoped_library_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 966310010917EBB9F261DA1D /* translator_test_scoped_library_ctocpp.cc */; };
 		1AEFBE4CCEF420D65AF26B82 /* preference_observer_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 34C6FB5467168BC65FE4BD3D /* preference_observer_cpptoc.h */; };
 		1B504997D28E86514BABAB90 /* layout_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0ADAA6D343309395D207BF2F /* layout_ctocpp.cc */; };
 		1C07CF04FAE5AE8F14F90504 /* label_button_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 67874BA6A506934997BA1D96 /* label_button_ctocpp.cc */; };
 		1EFAC1030A4A790C05047388 /* stream_writer_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 51B2D49F5D7DDBA0BE6CEA38 /* stream_writer_ctocpp.cc */; };
+		1FF62501E5FF8D63E689AC45 /* api_version_test_ref_ptr_library_child_child_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7DB22192CC82BA55125C9A7A /* api_version_test_ref_ptr_library_child_child_ctocpp.h */; };
 		22C8CE9287462AF3832199DD /* component_updater_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 209FB2B75E9F8F07D45FDA95 /* component_updater_ctocpp.cc */; };
 		23084793BC390075784D99B2 /* task_runner_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2A9D625F1FF37A350AD0303B /* task_runner_ctocpp.h */; };
 		23BA7E459A0845BC70750878 /* zip_reader_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = FB1BD402CB692A52A8BE3F85 /* zip_reader_ctocpp.h */; };
+		248F74E6F9FCFEFF3E13565C /* api_version_test_ref_ptr_client_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 751104DAB93C71FEEF07AC7D /* api_version_test_ref_ptr_client_cpptoc.cc */; };
 		249FDBF25F20E964D059144A /* resource_request_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1F97E639FEED23ED1516F806 /* resource_request_handler_cpptoc.cc */; };
 		25014CD5FA0B347375442481 /* shared_memory_region_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = A85F8984AA0638D626041BE4 /* shared_memory_region_ctocpp.h */; };
 		265D92C4843E3DCB14EEA8C0 /* component_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = C0C31AB74DBF607B31CA8CD3 /* component_ctocpp.h */; };
+		26F8805851923DCFDEE69B73 /* translator_test_scoped_library_child_child_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 0CEA984FAF4EB7610917197C /* translator_test_scoped_library_child_child_ctocpp.h */; };
 		27157D52848873B62A2FD2A0 /* process_message_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3A82F2957261960D33D6F448 /* process_message_ctocpp.cc */; };
 		272CB8D8445149EAC68EF469 /* jsdialog_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8B46A9BD909ED548ED1EEC4E /* jsdialog_callback_ctocpp.cc */; };
+		273EA00ACD51110C3C7DCFCD /* test_server_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 221083C7A6E5E440D06881E2 /* test_server_ctocpp.h */; };
+		278ECDD6CAE44E8359C11B7D /* api_version_test_scoped_client_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 98916324B02C252AFC8C1E1E /* api_version_test_scoped_client_cpptoc.cc */; };
 		28DA239215D38D80528238BF /* template_util.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = E1E179D5D0A219799245FB27 /* template_util.h */; };
 		29173FEA22B42CA5CE935CF0 /* window_delegate_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 52BFA6986C92D7111869DD55 /* window_delegate_cpptoc.cc */; };
 		2970513DA704C356119229D1 /* ctocpp_ref_counted.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 05A538F4A9F2F4BD82FF421C /* ctocpp_ref_counted.h */; };
 		29C678DE494D8C89622C7191 /* media_route_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8F3405D57B8480A070BA5ED1 /* media_route_ctocpp.cc */; };
+		2A920716656F0EFC550BAE12 /* api_version_test_ref_ptr_client_child_v2_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 5B78A46FBC601868CF972D93 /* api_version_test_ref_ptr_client_child_v2_cpptoc.cc */; };
 		2B3B8C85BC634DA930D415E1 /* focus_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 43A9914C0923F5200611D114 /* focus_handler_cpptoc.h */; };
 		2B461C7C4CB874CD3F8332D6 /* menu_model_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 6786577A3AA1C82ED0FAA0E4 /* menu_model_ctocpp.h */; };
 		2B56E62F78E122C0CEAB6877 /* media_source_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 33C59A262F0C747CC5F0D156 /* media_source_ctocpp.cc */; };
@@ -83,12 +98,17 @@
 		32D6F87138355C70B2D96B9B /* x509_cert_principal_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 87AE792111E685A8F0BC29A7 /* x509_cert_principal_ctocpp.h */; };
 		338F6DF28C31D807F4FAA52B /* jsdialog_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0DB8087979DB2B7C0E5D2290 /* jsdialog_handler_cpptoc.cc */; };
 		36246C2D0169734EE021D5FB /* cef_message_router_utils.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4442A5F3B3B1688B7EAE3236 /* cef_message_router_utils.cc */; };
+		375041ECC713E4142D675DF8 /* test_server_connection_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8FB0AB234252726368CCC03E /* test_server_connection_ctocpp.h */; };
 		37986B1016FCD85D6743A333 /* print_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = E373B9AF49588BCCFB9C5CDD /* print_handler_cpptoc.cc */; };
 		38252EAE3313EEA00A912F0E /* media_access_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = B7C3957CFAFAD6B81F63F093 /* media_access_callback_ctocpp.cc */; };
+		38FE8A50563CB5487C0647F4 /* translator_test_scoped_library_child_child_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 55FD96D9ABCC2CFAFBED0E93 /* translator_test_scoped_library_child_child_ctocpp.cc */; };
 		393BFDAE0FA1D906A5817538 /* find_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2C295C3734CCB890F1B95AE6 /* find_handler_cpptoc.cc */; };
 		39D92F26428286EC3ACA3E20 /* xml_reader_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8BB42CF60762B84DC231A317 /* xml_reader_ctocpp.cc */; };
+		3A062F74BA337DD37C7147C3 /* translator_test_scoped_library_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 80E613043D01771A43A5E70B /* translator_test_scoped_library_ctocpp.h */; };
+		3A2D3A02272F8D7B2D60113E /* input_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 70314C86C626922A041DECF1 /* input_handler_cpptoc.h */; };
 		3AB853B56838ABDFA0F3A283 /* ApplicationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D894F91D446BD7E4C7B0A897 /* ApplicationServices.framework */; };
 		3B3397DABD5EA5D7C0FC83ED /* select_client_certificate_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = E73FD3202C9494607700186F /* select_client_certificate_callback_ctocpp.h */; };
+		3C3AE623722589A830C6B69F /* api_version_test_ref_ptr_client_child_v2_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D9769CFE7D8E87A54E09C551 /* api_version_test_ref_ptr_client_child_v2_cpptoc.h */; };
 		3CF67BFCE4A344951461345F /* v8_accessor_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = EE528D913DCE0DF84A174675 /* v8_accessor_cpptoc.cc */; };
 		3DAF05A4E81424B52F089149 /* base_scoped_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 83CDDC1404C228281479FF56 /* base_scoped_cpptoc.cc */; };
 		3E1F23E4B004F1197032CEB2 /* response_filter_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 99FBF6F2040CC9C58B29991E /* response_filter_cpptoc.h */; };
@@ -97,6 +117,7 @@
 		406E9202A5C14CD0616E074E /* view_delegate_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 00B5043392B1DDC404C8AE84 /* view_delegate_cpptoc.cc */; };
 		41A8E0BA2992DF035B02FBEF /* cpptoc_ref_counted.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 81CE9793A5967AE4023C720C /* cpptoc_ref_counted.h */; };
 		42D561C6D561D6F9CC899EA4 /* menu_model_delegate_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 243091AD079D56C443A49816 /* menu_model_delegate_cpptoc.cc */; };
+		430A6BCABDC357946B29D16B /* api_version_test_scoped_library_child_child_v1_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6894C829A337B2615BCA8960 /* api_version_test_scoped_library_child_child_v1_ctocpp.cc */; };
 		4461EEA4939F8BBA40D170C6 /* cpptoc_scoped.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 01F027143F3C9B421DF1D0B8 /* cpptoc_scoped.h */; };
 		44CE04EF86B18431126050BE /* overlay_controller_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 39041F8D24C8B3618742B6F6 /* overlay_controller_ctocpp.cc */; };
 		461FE4FE3CCE9BA09906D27E /* cef_callback_helpers.cc in Sources */ = {isa = PBXBuildFile; fileRef = C5DF78612D3F8116902E2130 /* cef_callback_helpers.cc */; };
@@ -107,19 +128,26 @@
 		4B3589415209A4B5D7E0C70E /* browser_process_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9E9923FCBA6C1D0AE7111421 /* browser_process_handler_cpptoc.h */; };
 		4B52DDB41C2C1B9CC91B0D55 /* view_delegate_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 61279F91C6F766510D2E42EE /* view_delegate_cpptoc.h */; };
 		4C45ADE82E8FF87D6386463F /* permission_prompt_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8261D83698F8D5AB42C67F32 /* permission_prompt_callback_ctocpp.h */; };
+		4DAF15F1E0BDCACC7D163D3A /* api_version_test_ref_ptr_client_child_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 424E7A83D5B55626ED70C7FF /* api_version_test_ref_ptr_client_child_cpptoc.cc */; };
 		4EBFF33CF0EA772C96FE4E01 /* run_file_dialog_callback_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = EEDD1FF24C64E24BE55766C0 /* run_file_dialog_callback_cpptoc.h */; };
 		4EF0463D8E07EBCD1D1815A2 /* v8_accessor_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D5E782C91046F72B31D6CF62 /* v8_accessor_cpptoc.h */; };
 		4F1B392209C4B3BD522A5ADE /* request_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 578913BDE638CC087083407A /* request_handler_cpptoc.h */; };
+		4F844BF77A5FF0D5AB7BF23E /* test_server_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 769C2E6CB408FF08F4B8390E /* test_server_ctocpp.cc */; };
 		50333A365C9B36D2E7EEA8D6 /* cef_scoped_temp_dir.cc in Sources */ = {isa = PBXBuildFile; fileRef = BBF16F92652EAB38E9C02594 /* cef_scoped_temp_dir.cc */; };
 		51DFAF23CAF783DF2BF48E92 /* callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = EA99A755877A04CCC1A6B88B /* callback_ctocpp.cc */; };
 		5243B125C885571F955823DF /* registration_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 41C177AE622DC854C36D0CF7 /* registration_ctocpp.cc */; };
 		525D193A9B58F8BC39D5599F /* cookie_manager_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = E639288AC12288C9D204AB0F /* cookie_manager_ctocpp.cc */; };
 		527977EA933D16D41F024D48 /* task_manager_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = CFBC9F3E0917E6EDD7109107 /* task_manager_ctocpp.cc */; };
 		530DC511CCFB6C32A0FBA56D /* file_dialog_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = BE61B9214032F08691F416C6 /* file_dialog_callback_ctocpp.h */; };
+		5373CD08FDCB23696D6E0BA1 /* api_version_test_scoped_library_child_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = DFC46CAE907FC910A07C3EDE /* api_version_test_scoped_library_child_ctocpp.cc */; };
 		539C73E5842B1E8E044979EB /* drag_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 16FE3FB7DD18232DDF87AE3C /* drag_handler_cpptoc.h */; };
+		541D3A2CE31693F590347DCB /* capture_browser_window_callback_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = A4B9C28293B675B13704A38F /* capture_browser_window_callback_cpptoc.h */; };
 		54495322B6E242E56A1CD67F /* server_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6166A0866836149FFB0C6CA4 /* server_handler_cpptoc.cc */; };
 		54B2BA7A0986564F7AE59766 /* render_process_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = D6D49F616618CD65374DD768 /* render_process_handler_cpptoc.cc */; };
 		55F6B70FD4F8E7B7C08B5DEC /* cef_stream_resource_handler.cc in Sources */ = {isa = PBXBuildFile; fileRef = 22D03A998879350698E83714 /* cef_stream_resource_handler.cc */; };
+		56E626AEA8DAE882DB32ECDF /* api_version_test_scoped_library_child_child_v1_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 70292581FBA8AD069B989E25 /* api_version_test_scoped_library_child_child_v1_ctocpp.h */; };
+		57B4F730B2D3699915C52BA5 /* translator_test_scoped_library_child_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 66E0EC4F729E65B0EEC33F94 /* translator_test_scoped_library_child_ctocpp.h */; };
+		57F1DA64E53AA570868E3D7D /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8886CE64DCA77B9C2032ADB4 /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.cc */; };
 		59072B694292C4C933C8432B /* menu_model_delegate_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 884A79EE94F42CD071C46895 /* menu_model_delegate_cpptoc.h */; };
 		590BA1D1AC0D08A7E9BB3EF9 /* context_menu_params_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8FDA55CEDC39825B7D3B11E2 /* context_menu_params_ctocpp.cc */; };
 		5980678D1EBB0E1EC307A458 /* v8_array_buffer_release_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = F436A19E3BBF5DA6654FC40E /* v8_array_buffer_release_callback_cpptoc.cc */; };
@@ -127,6 +155,7 @@
 		5B45923AA2BC90EF1B0C1FFD /* string_visitor_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = D6CBB3B9E2E93C5D6BBB17A2 /* string_visitor_cpptoc.cc */; };
 		5C0FCE6BCA459224EF48EF80 /* v8_context_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = B7F1F0F953332214D8CC2B2E /* v8_context_ctocpp.cc */; };
 		5D405D60627E72B12049D7F6 /* dialog_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 72B614003136835C0D64EC46 /* dialog_handler_cpptoc.cc */; };
+		5DFCFB4500931D9D52FB351F /* translator_test_ref_ptr_library_child_child_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1D05B5D84CB52066F6040213 /* translator_test_ref_ptr_library_child_child_ctocpp.h */; };
 		5E0662B12D4B8F057824EE3E /* fill_layout_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3146B1EF800637AC9334AF42 /* fill_layout_ctocpp.cc */; };
 		5E23B8F626BDFED2AD3239E5 /* task_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3E5C1C4EC1AB7322F0BD964C /* task_cpptoc.cc */; };
 		5E48A9E6EADF52C43B3B849D /* cef_dump_without_crashing.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6C808F7CC9E1A32238EA6BAE /* cef_dump_without_crashing.cc */; };
@@ -142,6 +171,7 @@
 		660339C2E3EBA3128B072442 /* display_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D0C43AA49AB0C9D74CC3BEDB /* display_handler_cpptoc.h */; };
 		6633F89CCBAC6586C8939CAC /* thread_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 5D9C69E480631847FFC3DAE6 /* thread_ctocpp.cc */; };
 		66651C4D0712F7E3661243D6 /* life_span_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = EAB1E3AF99A9A11D5647E234 /* life_span_handler_cpptoc.h */; };
+		669BBADDED40935BA1FF57FF /* input_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9E6CFED9039A2AFDDDFBD8B0 /* input_handler_cpptoc.cc */; };
 		66EDFFF9B822998B29A28E19 /* download_item_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 578A854C77D06E8720BCFB3E /* download_item_callback_ctocpp.h */; };
 		66F152375FB776E6C5AC1A1C /* resource_bundle_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 03E3E734F664C41283A2C673 /* resource_bundle_ctocpp.h */; };
 		6852468BB013CF21CAF5B468 /* browser_process_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = FE83D000E463C2C528798A7A /* browser_process_handler_cpptoc.cc */; };
@@ -154,6 +184,7 @@
 		6FF283F2357D22F98FC3D397 /* resource_skip_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = F9B7600BF5A00171D3E29D90 /* resource_skip_callback_ctocpp.cc */; };
 		7015788DCF70AE4000D6E91A /* v8_stack_frame_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8195A972758D9874EB8EBFD3 /* v8_stack_frame_ctocpp.h */; };
 		70795398FFCB4ACB75BA20AE /* context_menu_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = A8AFD441F244D6640402E747 /* context_menu_handler_cpptoc.cc */; };
+		72058CB4DFAB86373C5BE97B /* translator_test_ref_ptr_library_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8AD388500E3202DC5B10C03F /* translator_test_ref_ptr_library_ctocpp.h */; };
 		7225F06E2096BC1F9222359A /* load_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 123B64FB6B7BAC93A90F8B1F /* load_handler_cpptoc.h */; };
 		72DF9472E7D97E9C3CCCABC9 /* v8_stack_frame_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 560BAAF312DA2F336E278FBC /* v8_stack_frame_ctocpp.cc */; };
 		72F1506E7953D2D102B98418 /* scheme_handler_factory_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = BEBA9214A5F05179C28082AF /* scheme_handler_factory_cpptoc.h */; };
@@ -164,9 +195,13 @@
 		75AE6A6DAC5375608FAEEA71 /* file_dialog_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9823E42DF01AF38B9BC4AD44 /* file_dialog_callback_ctocpp.cc */; };
 		7611E09895C0121DE7B33EDD /* media_sink_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3AE5B1BF8CE971252DB9B9BD /* media_sink_ctocpp.h */; };
 		769AEBB0AA7FEC38F8CA41B9 /* menu_button_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = E8D7B89DA01AD4DD17357ECF /* menu_button_ctocpp.cc */; };
+		78DE3F723D1BE223D54825A7 /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = F272821E38AFE1709C65CCEC /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.cc */; };
+		794E47189A555CFBFF73D107 /* api_version_test_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 4346260F6BD9FA87FEDC4DD3 /* api_version_test_ctocpp.h */; };
 		7A060F623E0ADF0A0F68F38C /* cookie_visitor_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2CC218F3720561BF2D153E1F /* cookie_visitor_cpptoc.cc */; };
 		7A7A8EF403DD4CF0CC6896B2 /* run_context_menu_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 4DC61C8EE74CCBABF2A2A72C /* run_context_menu_callback_ctocpp.h */; };
 		7ADAB120440D848AABC70A4C /* task_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 433DCCD6AD401AE2252F9253 /* task_cpptoc.h */; };
+		7B056A15BDB0062B4708BE9D /* api_version_test_ref_ptr_client_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5EF5F8D0B92ADEC555352DEA /* api_version_test_ref_ptr_client_cpptoc.h */; };
+		7B6D6EAADB8B8317AC1D738F /* api_version_test_ref_ptr_library_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 219939C3A72356B1BAE60A02 /* api_version_test_ref_ptr_library_ctocpp.h */; };
 		7BC396815677D3CD0D949943 /* accessibility_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8B4481D714B282A97FF62A6C /* accessibility_handler_cpptoc.h */; };
 		7BC3FE298440216B58AF5E27 /* audio_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 599D682DFEA8DDF096136F5A /* audio_handler_cpptoc.cc */; };
 		7C90EB6014E82B3E1785691F /* zip_reader_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9324C9297B44D8CFE79C8E53 /* zip_reader_ctocpp.cc */; };
@@ -184,22 +219,29 @@
 		831622416D96714D1C9028F3 /* keyboard_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2B1BC1E9CDBEC2302C6A464D /* keyboard_handler_cpptoc.h */; };
 		83C5E28FA800ACBB8CAB8B7F /* cef_byte_read_handler.cc in Sources */ = {isa = PBXBuildFile; fileRef = D341E7CA7BE107F15DCF02F0 /* cef_byte_read_handler.cc */; };
 		83D9D66D5FEFF7CBB0944B39 /* dev_tools_message_observer_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7B225FCA65F24462DB0004F1 /* dev_tools_message_observer_cpptoc.h */; };
+		84784F7CAE5619B77A488585 /* translator_test_ref_ptr_client_child_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = F0C48C5ED39E8BC44878CF93 /* translator_test_ref_ptr_client_child_cpptoc.cc */; };
+		847E9462E313BADFFADAAAA2 /* api_version_test_scoped_client_child_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = FBA9287FAA69AB95F445CE66 /* api_version_test_scoped_client_child_cpptoc.h */; };
 		8498C16722B85623FD0E257E /* fill_layout_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = F46F91454FC7A641714019F7 /* fill_layout_ctocpp.h */; };
 		84A0AC61005DD93C3964531B /* drag_data_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = CB59F9FB062BCD9CEFACFF65 /* drag_data_ctocpp.cc */; };
+		84ACD305134B83BC49D1626F /* test_server_connection_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = CE4EC6339E140B9E783EA3C8 /* test_server_connection_ctocpp.cc */; };
+		85792D7C127A23EC9D392B52 /* capture_browser_window_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8940BA64B492A9C0469558DC /* capture_browser_window_callback_cpptoc.cc */; };
 		866DD4B2EC10304F6C68E315 /* display_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1143C67EA1B5F79B83A447C4 /* display_ctocpp.cc */; };
 		86BBD2A6884527AE78D30177 /* write_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = E123C766633AD269B8B9CE97 /* write_handler_cpptoc.cc */; };
 		86D69BFDB6CB6777D73809BF /* request_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2C8004CD0F286D63B156AE5C /* request_handler_cpptoc.cc */; };
 		875A6134DDA4D0200DE1EFF2 /* sslinfo_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = ECB45B22927882471A2E1145 /* sslinfo_ctocpp.h */; };
 		87B0F1478D65CD2C523C569D /* command_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = B432FDB89000F95429255608 /* command_handler_cpptoc.h */; };
 		881A83D2B370A9D2B293B649 /* transfer_util.cc in Sources */ = {isa = PBXBuildFile; fileRef = FE960DCCE5C23ADEBA3DC71B /* transfer_util.cc */; };
+		8995B2F27EEC056ED129AFE7 /* test_server_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9E8BCEC54D32B0593EDFD675 /* test_server_handler_cpptoc.h */; };
 		8B7401F844FCF130E3A142EB /* libcef_dll_dylib.cc in Sources */ = {isa = PBXBuildFile; fileRef = D86B72BC7DAEAD16A7D5C380 /* libcef_dll_dylib.cc */; };
 		8C1140BFBD80DD1105564F15 /* print_job_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = B30F008E55AEE65BF743DBA4 /* print_job_callback_ctocpp.cc */; };
 		8C6D6BD64C1E422D1A1741B1 /* component_update_callback_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 93D671734A39D2E414878C47 /* component_update_callback_cpptoc.h */; };
 		8CF58CBF90B80D68E036928F /* command_line_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 39A9ED0D13CE9EE54F981138 /* command_line_ctocpp.cc */; };
+		8D15C9075204555B0D459DE7 /* translator_test_ref_ptr_client_child_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = B45954BB5DBF4DD37EB96E6B /* translator_test_ref_ptr_client_child_cpptoc.h */; };
 		8D78CE484BB0EED45A9D3558 /* before_download_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3CA8A81FF6518DE383167F90 /* before_download_callback_ctocpp.h */; };
 		8DDCCC5D04B0279C574AE24F /* sslstatus_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 5B6D60A3C826EE6DB8EBABC9 /* sslstatus_ctocpp.cc */; };
 		8E17360898D1EAE5688C2E9A /* find_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 722841A6B60926C2471B6264 /* find_handler_cpptoc.h */; };
 		8EA5C158D60C170EB21C597B /* shutdown_checker.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0DFB4C3698A16EF0EA2BB90A /* shutdown_checker.cc */; };
+		8FD8044EAB2F679C1BC05BFC /* translator_test_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = EF1EF49DBBE01451E5C47EAF /* translator_test_ctocpp.h */; };
 		8FE1A24708D2D6E852B32910 /* browser_host_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = AB87F9AC30F2864D38F21EEB /* browser_host_ctocpp.h */; };
 		9100B334927F4EDF7A64A576 /* context_menu_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2337CFAAAB29B469E75F0978 /* context_menu_handler_cpptoc.h */; };
 		917CCB1B7E72B407CB207D35 /* read_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7D5FEADACFA56D98071CE3DD /* read_handler_cpptoc.h */; };
@@ -207,11 +249,14 @@
 		9246A4F2AC31959234B37DB6 /* dictionary_value_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = F783C57F6F48E97A01272C42 /* dictionary_value_ctocpp.cc */; };
 		940E5EB0507E694B9B144E43 /* task_manager_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2B8A4691BA0A1B3791DD3511 /* task_manager_ctocpp.h */; };
 		94474A6D08353DD522234059 /* scheme_registrar_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = F97785BDC1CAA73B70ED33EB /* scheme_registrar_ctocpp.cc */; };
+		946E4CD58EDD4B3EFD5C507D /* api_version_test_ref_ptr_library_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0B3A3A0D02E12997619E12C0 /* api_version_test_ref_ptr_library_ctocpp.cc */; };
 		94A98A1ADA8B07748C8953A6 /* life_span_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = FD2289352DEB91D93A52F43B /* life_span_handler_cpptoc.cc */; };
 		94E9C44EB1F1B26083786C5B /* navigation_entry_visitor_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = D3D7C21069409A4CAF41470A /* navigation_entry_visitor_cpptoc.cc */; };
 		94F11A72C788EFB73F05BEA1 /* menu_button_pressed_lock_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = CE42C1D9CA4A9B9BBDE5993C /* menu_button_pressed_lock_ctocpp.h */; };
 		954B7B848431A40B117B6839 /* drag_data_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 91DE324BB86434FB862E76E5 /* drag_data_ctocpp.h */; };
+		957DBAC2BFCDBBB2F81837B9 /* api_version_test_scoped_library_child_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = EEC228209F5DE498B8C392C2 /* api_version_test_scoped_library_child_ctocpp.h */; };
 		95882D31412F5D7F4D29F174 /* response_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8349FD338E0C3BB126D3E7B4 /* response_ctocpp.cc */; };
+		95C7EFF95681C11798ECC865 /* api_version_test_scoped_library_child_child_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = DD3E668FF66EA6EE5C4A06B2 /* api_version_test_scoped_library_child_child_ctocpp.cc */; };
 		96183447CAF90E18B510A767 /* button_delegate_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 80C0F5C716C3D55C410C45F8 /* button_delegate_cpptoc.h */; };
 		962F398F4B7DF714FB2EEB87 /* browser_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 51F49A8814C1DF63FBF37EE5 /* browser_ctocpp.cc */; };
 		965C35FEC95911A33A039BFE /* v8_value_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 39ACB605BBE69C0CD5813DF0 /* v8_value_ctocpp.cc */; };
@@ -219,9 +264,11 @@
 		967DDD6FCD99DA867338BB60 /* end_tracing_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 02D97EC52A1F20CF2B9C89F8 /* end_tracing_callback_cpptoc.cc */; };
 		974DC001A21A7450074FC65C /* run_file_dialog_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 5D62926A4165EB85F8F3B5C7 /* run_file_dialog_callback_cpptoc.cc */; };
 		9754B0CE3C1E065380B751AF /* browser_view_delegate_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 635E06000C0AEBA06ABACFEA /* browser_view_delegate_cpptoc.h */; };
+		9796D14FB382276FEB894EC0 /* translator_test_ref_ptr_library_child_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = DDDD7E4C4674268A44FA4AD5 /* translator_test_ref_ptr_library_child_ctocpp.h */; };
 		97D07EDF2E217FC2895FCCD5 /* string_visitor_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8CAAC83C4B68DF617225885B /* string_visitor_cpptoc.h */; };
 		98041FC1F1B795C685A8C619 /* button_delegate_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 86190AD7832E624C3B13E94A /* button_delegate_cpptoc.cc */; };
 		984A62B2ED6E0C5996E6511B /* media_router_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = D6C98C6F6A3AA2750D21ED82 /* media_router_ctocpp.cc */; };
+		9865EE9E8BB43415608E14B0 /* api_version_test_scoped_library_child_child_v2_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7231A9AD8674B3858D63D7AB /* api_version_test_scoped_library_child_child_v2_ctocpp.h */; };
 		98CF55AF40D1EC2ACC2F9172 /* domvisitor_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 6396C6A1DF6F3F6D6D70CC65 /* domvisitor_cpptoc.h */; };
 		9907CBAAD200F42E80582BAD /* cef_weak_ptr.cc in Sources */ = {isa = PBXBuildFile; fileRef = 221DB055DEA01A8B1F69460A /* cef_weak_ptr.cc */; };
 		9A22DC147B7158CE7E00C30E /* download_item_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = F6DB703C100784B3CC09535C /* download_item_ctocpp.cc */; };
@@ -247,18 +294,23 @@
 		A5A7F5EA945AC359F6560A90 /* cef_message_router_utils.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 23AB33C16F3D23FF6DF4DAFE /* cef_message_router_utils.h */; };
 		A6DBBA213E2B4D28B58E6551 /* render_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 439399CE251813FBB4BEB58B /* render_handler_cpptoc.h */; };
 		A76371DB93B46D049C175F4C /* render_process_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 197D197D8E96CCAE52F3B0F8 /* render_process_handler_cpptoc.h */; };
+		A7F8EB706478B4E1466A8CFB /* api_version_test_scoped_library_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = C1E0C165799490B6480BBBB5 /* api_version_test_scoped_library_ctocpp.cc */; };
 		A9018C87707049A22D5873B5 /* jsdialog_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = B8600AEE21F57B9C9E227687 /* jsdialog_callback_ctocpp.h */; };
+		AA9827983FE80AED5F016422 /* translator_test_scoped_client_child_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 15B79CA180BCF483061802A4 /* translator_test_scoped_client_child_cpptoc.h */; };
 		AAC7B53CAB70DBC42B042313 /* set_cookie_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = E1211BADA6A97E56BDD1AF3F /* set_cookie_callback_cpptoc.cc */; };
 		AB30BD9410ECB1BB5EAE68E0 /* thread_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3E3808E2D02791D59E1098A0 /* thread_ctocpp.h */; };
 		AC211EED133042471A605221 /* print_settings_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1CC330B9B3A4E19A47B82322 /* print_settings_ctocpp.h */; };
 		AC2CC5215AFE2CFB1A1C5244 /* menu_button_pressed_lock_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1E76F64F0D88044AD42099ED /* menu_button_pressed_lock_ctocpp.cc */; };
+		AC4A754D6DAA79A7194C03B0 /* translator_test_ref_ptr_client_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 7C15EA8D7E1594A845737E91 /* translator_test_ref_ptr_client_cpptoc.cc */; };
 		AD5C3C536422A5F922B50CE2 /* jsdialog_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5CC765E51BA1CCEC39F17AE2 /* jsdialog_handler_cpptoc.h */; };
 		AF35CBC6FAE207CCC251A0D7 /* navigation_entry_visitor_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = A7A34B317FCC585055E2E1F7 /* navigation_entry_visitor_cpptoc.h */; };
+		AF856E95199F96019DE24F5D /* api_version_test_ref_ptr_library_child_child_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 766D0E7D775BC62D5BD926D2 /* api_version_test_ref_ptr_library_child_child_ctocpp.cc */; };
 		B07F0CCAC17C5844C51DB893 /* component_updater_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3A8F3B46C3AB0819A8A98B05 /* component_updater_ctocpp.h */; };
 		B089A334D06A6C59F097335E /* delete_cookies_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = CD4078B6BE7B478D61B1A7FB /* delete_cookies_callback_cpptoc.cc */; };
 		B09E88B336A678608E636C19 /* request_context_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = C0D930D86DDFB48BEE537EBF /* request_context_handler_cpptoc.h */; };
 		B12072E8109DA89D08EADAC9 /* print_job_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 6B17A9B420824ECD2F7F133E /* print_job_callback_ctocpp.h */; };
 		B1C63ED9269817A13B307EF6 /* completion_callback_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7B8AE30CFCD679846958F5F2 /* completion_callback_cpptoc.h */; };
+		B1E957337F641CBE2CF85E3A /* translator_test_scoped_client_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0C1172820CD9F2026E3EC663 /* translator_test_scoped_client_cpptoc.cc */; };
 		B21412F7FB033D39FFC33A4D /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18BB36B7104642CB5851B764 /* AppKit.framework */; };
 		B29A5371A23F8CE3053177C6 /* scheme_handler_factory_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = E81E5CB161BF851CD12D19F7 /* scheme_handler_factory_cpptoc.cc */; };
 		B35194BE671714AE7387B51C /* media_route_create_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = ABF5F04A7CD554BF969DE7AF /* media_route_create_callback_cpptoc.cc */; };
@@ -274,16 +326,20 @@
 		BB62249202C2C6F938572B3A /* cef_callback_internal.cc in Sources */ = {isa = PBXBuildFile; fileRef = 60E8D3F51F83F410CD70C380 /* cef_callback_internal.cc */; };
 		BC6C03C5E992CD539EADB1B0 /* preference_manager_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 987A04EFF166B1FAA441FC66 /* preference_manager_ctocpp.cc */; };
 		BC7B28663B9E91E72DA127E7 /* button_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = C2A428B6E5F2AD3C1FBBA838 /* button_ctocpp.cc */; };
+		BCD3CDA5C1A4AA6A287A5E43 /* translator_test_scoped_client_child_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = C27AC5EFC0769CCA11212E8A /* translator_test_scoped_client_child_cpptoc.cc */; };
 		BCEA5F4F4A7A508CBDAF8FA1 /* media_observer_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9FF78326DD8DD13C6A62044A /* media_observer_cpptoc.cc */; };
 		BD383D2AF602557162ED2A34 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A555185BC65DE95D9523CAD8 /* Security.framework */; };
 		BD949D210ACFA181E16049DB /* window_delegate_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 0BA0892F9E8A1521267A44BF /* window_delegate_cpptoc.h */; };
 		BDCD2AB1E2F98E5AFB56DFB2 /* frame_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1F224F73EFD1891AF3E6A419 /* frame_handler_cpptoc.cc */; };
+		BDE9591B9DDB3FA5BBFCF743 /* translator_test_ref_ptr_library_child_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = BDBD49CE6341AF19076BD7F2 /* translator_test_ref_ptr_library_child_ctocpp.cc */; };
 		BEBB3C456AE64F9501E9650D /* menu_button_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5EC3230ADF9C81E9177D785D /* menu_button_ctocpp.h */; };
 		BEE2792B23C96641F931D1C5 /* preference_manager_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 29442F33BAA21F6A9B20626C /* preference_manager_ctocpp.h */; };
 		BFBEAA4049875CEF1EF8B06D /* download_image_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = DDBC7520A007B2C6DACD2D73 /* download_image_callback_cpptoc.cc */; };
 		C046CFE81AB1478EBAB19ADB /* shared_process_message_builder_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4D797285BD64F63B30EB919A /* shared_process_message_builder_ctocpp.cc */; };
 		C0A0340EE543945BBCBE0EF0 /* download_image_callback_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = B1D95792CD5748A3C949FC04 /* download_image_callback_cpptoc.h */; };
 		C17E92EDEB0AA4224E76FA92 /* preference_registrar_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4FD03426C0D9DA21B835FF21 /* preference_registrar_ctocpp.cc */; };
+		C1B0E83C61E4DFBE8E3101F1 /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = EE8D05BFD37253156E765BA9 /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.h */; };
+		C3167C6CD45BCC919F631994 /* api_version_test_scoped_library_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 98A233BFE87E6BCC47C0914C /* api_version_test_scoped_library_ctocpp.h */; };
 		C39904B32DBC142AFD3C8A68 /* cef_atomic_flag.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6AB41FE311189BE073F6B2A5 /* cef_atomic_flag.cc */; };
 		C3CEE56BCCFE2F1F8EDDD2B9 /* panel_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = DE45A76FB1A2D5C532D26EA5 /* panel_ctocpp.h */; };
 		C45236C4E740A0ED56F7E8BB /* panel_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1B70D987033EB35CEC9CF115 /* panel_ctocpp.cc */; };
@@ -298,8 +354,10 @@
 		CBF3C58DC62D6F3AB983CC38 /* cookie_access_filter_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 625BC4E057B4F8AAF3A33436 /* cookie_access_filter_cpptoc.h */; };
 		CDEC37F90F49D9AA6209339D /* v8_backing_store_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = E50C4BAFBC1870BE840727A9 /* v8_backing_store_ctocpp.h */; };
 		CE4E371556CFF7C37FD259E5 /* v8_array_buffer_release_callback_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = F487E2EA48517E914A05C322 /* v8_array_buffer_release_callback_cpptoc.h */; };
+		CFAFCBE549A61F22D4B1050D /* api_version_test_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = F467B888D549DFB931A771B7 /* api_version_test_ctocpp.cc */; };
 		CFDD97426B7C38496C99AA46 /* scheme_registrar_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 11C3DC7367616D0045873B50 /* scheme_registrar_ctocpp.h */; };
 		CFE73334DFE7292BDFB850C9 /* focus_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = CBADFFBC6FA2CE86F61A3075 /* focus_handler_cpptoc.cc */; };
+		D1882A3A35A43B9D7248A937 /* translator_test_ref_ptr_library_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 058EA59DC182B702F4931AEA /* translator_test_ref_ptr_library_ctocpp.cc */; };
 		D198ADEB99142C9F1303A527 /* media_source_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = F5D8E78BC5082B293D35F0A7 /* media_source_ctocpp.h */; };
 		D38FDC66346EA9893C0B5A4A /* post_data_element_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 1ED4021F6546D3BEFDA02BE8 /* post_data_element_ctocpp.h */; };
 		D45C2696ABA28BCF27AB8788 /* cef_browser_info_map.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2E3BF14CB7453DDB7A4FE73F /* cef_browser_info_map.h */; };
@@ -312,6 +370,7 @@
 		DADF2B8D288C50473090D3E6 /* post_data_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = ECB924E61111E45B2B6F2664 /* post_data_ctocpp.h */; };
 		DB022FF53A3FECDC4B45BF64 /* registration_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = ED202729EF1B04B4FE62041B /* registration_ctocpp.h */; };
 		DB24BA4D5668290E5CB6754A /* unresponsive_process_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = DD5B3BF21522632DC574CEF1 /* unresponsive_process_callback_ctocpp.cc */; };
+		DB70F34E18D36F82503234D0 /* translator_test_scoped_library_child_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9D717B5596ECD43683D7B7B0 /* translator_test_scoped_library_child_ctocpp.cc */; };
 		DBCE8A08AAE45D5E73FD3B28 /* window_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7F32707BCCAF229225C8B539 /* window_ctocpp.h */; };
 		DC3E353C7BB18B98B8C10BAD /* pdf_print_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = DC4825B362BD73E1CD2CD471 /* pdf_print_callback_cpptoc.cc */; };
 		DDFED947BFCFA93E2A5BF9EC /* v8_backing_store_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 3B3BFE96CB171FC1FDCCDFD0 /* v8_backing_store_ctocpp.cc */; };
@@ -319,8 +378,11 @@
 		E11A12FD7809570860E7CE0D /* frame_handler_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 198BCD78F9D449CF0E923593 /* frame_handler_cpptoc.h */; };
 		E15256D5D7EA73C1A16C6CF9 /* value_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 357AB3D2B5609088F6AED3E7 /* value_ctocpp.cc */; };
 		E1BECC275F6E6D68747C551B /* download_item_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = D267DA0F50707A9766AB458F /* download_item_callback_ctocpp.cc */; };
+		E215A2059862FF047458638C /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7A47E7384883C214D0824626 /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.h */; };
+		E2A5C8C303ABE5BBDC631DD4 /* api_version_test_ref_ptr_library_child_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = FD97454E54F3EDDC06F44629 /* api_version_test_ref_ptr_library_child_ctocpp.h */; };
 		E2E2EADE65066420326708D8 /* resource_skip_callback_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 6A680A9471E41256D6E73BEB /* resource_skip_callback_ctocpp.h */; };
 		E51A416B576EA6AAA0278825 /* domdocument_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D7D47A66785B7992FB5A917A /* domdocument_ctocpp.h */; };
+		E5CCC715C757085635869669 /* api_version_test_scoped_client_child_v2_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 094C880D4CBCB57DDE6F03F1 /* api_version_test_scoped_client_child_v2_cpptoc.cc */; };
 		E69956BDD97724D12A1012C8 /* component_update_callback_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = FB1BC0433122732A78EA7E47 /* component_update_callback_cpptoc.cc */; };
 		E7546A5CB171C2677190D70D /* urlrequest_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 928F8ABDE7AEAD9FC27F715A /* urlrequest_ctocpp.h */; };
 		E85B68682C63F480A3B0FF44 /* run_context_menu_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6744CC53C3CC281DBB56A2F6 /* run_context_menu_callback_ctocpp.cc */; };
@@ -332,10 +394,13 @@
 		EB1AF96B6BEC15B99DC8FC84 /* frame_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D2E704A71D24331CB5EFCDA1 /* frame_ctocpp.h */; };
 		EBA28B4421107F49AC76D9F3 /* media_route_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 2DF8BEFF16AF5ED2A3BF438C /* media_route_ctocpp.h */; };
 		EBCF68ABEA12D028675DDC00 /* textfield_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 5B5DACC439A853D5AF94FBA0 /* textfield_ctocpp.h */; };
+		EC8B5ECF5417331E3FFD7D96 /* api_version_test_ref_ptr_library_child_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 71CD19757A83148E8EB80E1E /* api_version_test_ref_ptr_library_child_ctocpp.cc */; };
 		ED3E176431F4D6FD7B69A9D4 /* response_ctocpp.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = FBF6270D51D8A16FFA3614D7 /* response_ctocpp.h */; };
 		ED8678C13FDFDA96DBE17714 /* textfield_delegate_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = 0C5CE7F7A135174275844C9F /* textfield_delegate_cpptoc.h */; };
+		EE85482E432F5AA6F329BAE8 /* api_version_test_ref_ptr_client_child_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = D633491D458F8805116B3B7A /* api_version_test_ref_ptr_client_child_cpptoc.h */; };
 		EEED5E31627E46F9FAB20C9B /* cef_message_router.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8B9FC97122054B9BF7228599 /* cef_message_router.cc */; };
 		EF1F72AE03E9535B9F5D4EB7 /* permission_prompt_callback_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = ADF54DF0EE2A17BCA6BD520F /* permission_prompt_callback_ctocpp.cc */; };
+		EFAA4641EDFD84DB947AD59E /* api_version_test_scoped_library_child_child_v2_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = C1503E715A411CF952F5B305 /* api_version_test_scoped_library_child_child_v2_ctocpp.cc */; };
 		EFBAE8F828D4280333906D8D /* textfield_delegate_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6D3564E75F529D2D8C06DA14 /* textfield_delegate_cpptoc.cc */; };
 		EFD81360A8AF5376F5AAA594 /* resolve_callback_cpptoc.h in CopyFiles */ = {isa = PBXBuildFile; fileRef = EA8E430603C4CC48035A38DD /* resolve_callback_cpptoc.h */; };
 		F0E0F3129406BFA378F67379 /* libcef_dll_wrapper.cc in Sources */ = {isa = PBXBuildFile; fileRef = E77B651B05B057298EADFB7E /* libcef_dll_wrapper.cc */; };
@@ -361,6 +426,7 @@
 		FBAD3CB4F5D3A0751597A846 /* dev_tools_message_observer_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = CC0C12D45E9FAF89358778B3 /* dev_tools_message_observer_cpptoc.cc */; };
 		FBC43E01F9E1FC93496878EB /* v8_stack_trace_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 64F4C31AC4AE05CE11558D90 /* v8_stack_trace_ctocpp.cc */; };
 		FD0E168AA8EA1088A4B2C4C5 /* resource_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = A00E0635C8BE1B82E8D2BFA1 /* resource_handler_cpptoc.cc */; };
+		FDF27EA39C549183E9D6D186 /* test_server_handler_cpptoc.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4972C56E3C7FB29668D7E908 /* test_server_handler_cpptoc.cc */; };
 		FF632991792B8E6594A20701 /* scroll_view_ctocpp.cc in Sources */ = {isa = PBXBuildFile; fileRef = 07DBEF78D247F9F521F1C856 /* scroll_view_ctocpp.cc */; };
 /* End PBXBuildFile section */
 
@@ -382,6 +448,23 @@
 			dstSubfolderSpec = 16;
 			files = (
 				7BC396815677D3CD0D949943 /* accessibility_handler_cpptoc.h in CopyFiles */,
+				794E47189A555CFBFF73D107 /* api_version_test_ctocpp.h in CopyFiles */,
+				EE85482E432F5AA6F329BAE8 /* api_version_test_ref_ptr_client_child_cpptoc.h in CopyFiles */,
+				3C3AE623722589A830C6B69F /* api_version_test_ref_ptr_client_child_v2_cpptoc.h in CopyFiles */,
+				7B056A15BDB0062B4708BE9D /* api_version_test_ref_ptr_client_cpptoc.h in CopyFiles */,
+				1FF62501E5FF8D63E689AC45 /* api_version_test_ref_ptr_library_child_child_ctocpp.h in CopyFiles */,
+				C1B0E83C61E4DFBE8E3101F1 /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.h in CopyFiles */,
+				E215A2059862FF047458638C /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.h in CopyFiles */,
+				E2A5C8C303ABE5BBDC631DD4 /* api_version_test_ref_ptr_library_child_ctocpp.h in CopyFiles */,
+				7B6D6EAADB8B8317AC1D738F /* api_version_test_ref_ptr_library_ctocpp.h in CopyFiles */,
+				847E9462E313BADFFADAAAA2 /* api_version_test_scoped_client_child_cpptoc.h in CopyFiles */,
+				03B9B8E690EFE65C181E2DA9 /* api_version_test_scoped_client_child_v2_cpptoc.h in CopyFiles */,
+				06CCDED3D74A632E41993B19 /* api_version_test_scoped_client_cpptoc.h in CopyFiles */,
+				0B1905CE5AFF3AB239E274BB /* api_version_test_scoped_library_child_child_ctocpp.h in CopyFiles */,
+				56E626AEA8DAE882DB32ECDF /* api_version_test_scoped_library_child_child_v1_ctocpp.h in CopyFiles */,
+				9865EE9E8BB43415608E14B0 /* api_version_test_scoped_library_child_child_v2_ctocpp.h in CopyFiles */,
+				957DBAC2BFCDBBB2F81837B9 /* api_version_test_scoped_library_child_ctocpp.h in CopyFiles */,
+				C3167C6CD45BCC919F631994 /* api_version_test_scoped_library_ctocpp.h in CopyFiles */,
 				9FCDC84182A079A073B633B2 /* app_cpptoc.h in CopyFiles */,
 				D713A300BEF6AAFCBC23F173 /* audio_handler_cpptoc.h in CopyFiles */,
 				9CD5EC380EB18923E3730941 /* auth_callback_ctocpp.h in CopyFiles */,
@@ -398,6 +481,7 @@
 				2E65DEE72592B58A1A737B4E /* button_ctocpp.h in CopyFiles */,
 				96183447CAF90E18B510A767 /* button_delegate_cpptoc.h in CopyFiles */,
 				A1E248E550C938039995FFE7 /* callback_ctocpp.h in CopyFiles */,
+				541D3A2CE31693F590347DCB /* capture_browser_window_callback_cpptoc.h in CopyFiles */,
 				D45C2696ABA28BCF27AB8788 /* cef_browser_info_map.h in CopyFiles */,
 				A5A7F5EA945AC359F6560A90 /* cef_message_router_utils.h in CopyFiles */,
 				4A7CCC426D8D057A419D341F /* client_cpptoc.h in CopyFiles */,
@@ -439,6 +523,7 @@
 				EB1AF96B6BEC15B99DC8FC84 /* frame_ctocpp.h in CopyFiles */,
 				E11A12FD7809570860E7CE0D /* frame_handler_cpptoc.h in CopyFiles */,
 				9674167647E73CDAEDE42DC7 /* image_ctocpp.h in CopyFiles */,
+				3A2D3A02272F8D7B2D60113E /* input_handler_cpptoc.h in CopyFiles */,
 				A9018C87707049A22D5873B5 /* jsdialog_callback_ctocpp.h in CopyFiles */,
 				AD5C3C536422A5F922B50CE2 /* jsdialog_handler_cpptoc.h in CopyFiles */,
 				831622416D96714D1C9028F3 /* keyboard_handler_cpptoc.h in CopyFiles */,
@@ -518,10 +603,24 @@
 				940E5EB0507E694B9B144E43 /* task_manager_ctocpp.h in CopyFiles */,
 				23084793BC390075784D99B2 /* task_runner_ctocpp.h in CopyFiles */,
 				28DA239215D38D80528238BF /* template_util.h in CopyFiles */,
+				375041ECC713E4142D675DF8 /* test_server_connection_ctocpp.h in CopyFiles */,
+				273EA00ACD51110C3C7DCFCD /* test_server_ctocpp.h in CopyFiles */,
+				8995B2F27EEC056ED129AFE7 /* test_server_handler_cpptoc.h in CopyFiles */,
 				EBCF68ABEA12D028675DDC00 /* textfield_ctocpp.h in CopyFiles */,
 				ED8678C13FDFDA96DBE17714 /* textfield_delegate_cpptoc.h in CopyFiles */,
 				AB30BD9410ECB1BB5EAE68E0 /* thread_ctocpp.h in CopyFiles */,
 				3E4EBAFDDD307E241E187C92 /* transfer_util.h in CopyFiles */,
+				8FD8044EAB2F679C1BC05BFC /* translator_test_ctocpp.h in CopyFiles */,
+				8D15C9075204555B0D459DE7 /* translator_test_ref_ptr_client_child_cpptoc.h in CopyFiles */,
+				0B2C254A485081BC811E17C3 /* translator_test_ref_ptr_client_cpptoc.h in CopyFiles */,
+				5DFCFB4500931D9D52FB351F /* translator_test_ref_ptr_library_child_child_ctocpp.h in CopyFiles */,
+				9796D14FB382276FEB894EC0 /* translator_test_ref_ptr_library_child_ctocpp.h in CopyFiles */,
+				72058CB4DFAB86373C5BE97B /* translator_test_ref_ptr_library_ctocpp.h in CopyFiles */,
+				AA9827983FE80AED5F016422 /* translator_test_scoped_client_child_cpptoc.h in CopyFiles */,
+				13FC7B8D2FC21C93AF9CB0E0 /* translator_test_scoped_client_cpptoc.h in CopyFiles */,
+				26F8805851923DCFDEE69B73 /* translator_test_scoped_library_child_child_ctocpp.h in CopyFiles */,
+				57B4F730B2D3699915C52BA5 /* translator_test_scoped_library_child_ctocpp.h in CopyFiles */,
+				3A062F74BA337DD37C7147C3 /* translator_test_scoped_library_ctocpp.h in CopyFiles */,
 				2C96532946CEC11B163FC63A /* unresponsive_process_callback_ctocpp.h in CopyFiles */,
 				313F4DB5036C1F71DD3D5E05 /* urlrequest_client_cpptoc.h in CopyFiles */,
 				E7546A5CB171C2677190D70D /* urlrequest_ctocpp.h in CopyFiles */,
@@ -554,26 +653,33 @@
 
 /* Begin PBXFileReference section */
 		00B5043392B1DDC404C8AE84 /* view_delegate_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = view_delegate_cpptoc.cc; sourceTree = "<group>"; };
+		015EE79D1ED2263A085BF0B3 /* translator_test_ref_ptr_library_child_child_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_ref_ptr_library_child_child_ctocpp.cc; sourceTree = "<group>"; };
 		01F027143F3C9B421DF1D0B8 /* cpptoc_scoped.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = cpptoc_scoped.h; sourceTree = "<group>"; };
 		02827C68E7BE8B40C4018580 /* context_menu_params_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = context_menu_params_ctocpp.h; sourceTree = "<group>"; };
 		0288A7C2CC5C3274EC849715 /* server_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = server_ctocpp.h; sourceTree = "<group>"; };
 		02D97EC52A1F20CF2B9C89F8 /* end_tracing_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = end_tracing_callback_cpptoc.cc; sourceTree = "<group>"; };
 		03E3E734F664C41283A2C673 /* resource_bundle_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = resource_bundle_ctocpp.h; sourceTree = "<group>"; };
+		058EA59DC182B702F4931AEA /* translator_test_ref_ptr_library_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_ref_ptr_library_ctocpp.cc; sourceTree = "<group>"; };
 		05A538F4A9F2F4BD82FF421C /* ctocpp_ref_counted.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ctocpp_ref_counted.h; sourceTree = "<group>"; };
 		05D280159869E336B30F347B /* frame_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = frame_ctocpp.cc; sourceTree = "<group>"; };
 		07DBEF78D247F9F521F1C856 /* scroll_view_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = scroll_view_ctocpp.cc; sourceTree = "<group>"; };
 		08B3B5BB62192339CE572048 /* browser_host_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = browser_host_ctocpp.cc; sourceTree = "<group>"; };
 		0904039837DEAEB5FC6FBF85 /* media_router_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = media_router_ctocpp.h; sourceTree = "<group>"; };
+		094C880D4CBCB57DDE6F03F1 /* api_version_test_scoped_client_child_v2_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_scoped_client_child_v2_cpptoc.cc; sourceTree = "<group>"; };
 		098612971176735049547414 /* download_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = download_handler_cpptoc.h; sourceTree = "<group>"; };
 		0A279F0743566F3114C4E686 /* media_sink_device_info_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = media_sink_device_info_callback_cpptoc.cc; sourceTree = "<group>"; };
+		0AC2114660702B0F3C449FA9 /* api_version_test_scoped_client_child_v2_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_scoped_client_child_v2_cpptoc.h; sourceTree = "<group>"; };
 		0ADAA6D343309395D207BF2F /* layout_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = layout_ctocpp.cc; sourceTree = "<group>"; };
 		0B27F99DB5D83AB1B46B14CC /* preference_observer_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = preference_observer_cpptoc.cc; sourceTree = "<group>"; };
+		0B3A3A0D02E12997619E12C0 /* api_version_test_ref_ptr_library_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ref_ptr_library_ctocpp.cc; sourceTree = "<group>"; };
 		0B7BF188916B683238DDB4AB /* end_tracing_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = end_tracing_callback_cpptoc.h; sourceTree = "<group>"; };
 		0B966F88204BE81771C092A2 /* v8_interceptor_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v8_interceptor_cpptoc.h; sourceTree = "<group>"; };
 		0BA0892F9E8A1521267A44BF /* window_delegate_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = window_delegate_cpptoc.h; sourceTree = "<group>"; };
+		0C1172820CD9F2026E3EC663 /* translator_test_scoped_client_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_scoped_client_cpptoc.cc; sourceTree = "<group>"; };
 		0C30776BF6661F6299B2F039 /* binary_value_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = binary_value_ctocpp.h; sourceTree = "<group>"; };
 		0C5931440AAEBF00A6605B94 /* v8_value_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v8_value_ctocpp.h; sourceTree = "<group>"; };
 		0C5CE7F7A135174275844C9F /* textfield_delegate_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = textfield_delegate_cpptoc.h; sourceTree = "<group>"; };
+		0CEA984FAF4EB7610917197C /* translator_test_scoped_library_child_child_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_scoped_library_child_child_ctocpp.h; sourceTree = "<group>"; };
 		0D94955602A0A7B5270C61AB /* transfer_util.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = transfer_util.h; sourceTree = "<group>"; };
 		0DB8087979DB2B7C0E5D2290 /* jsdialog_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = jsdialog_handler_cpptoc.cc; sourceTree = "<group>"; };
 		0DFB4C3698A16EF0EA2BB90A /* shutdown_checker.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = shutdown_checker.cc; sourceTree = "<group>"; };
@@ -586,6 +692,7 @@
 		123B64FB6B7BAC93A90F8B1F /* load_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = load_handler_cpptoc.h; sourceTree = "<group>"; };
 		15459EF100D50ECE6DDAF430 /* print_dialog_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = print_dialog_callback_ctocpp.h; sourceTree = "<group>"; };
 		1583A4EE497ECEBCFC9EBC86 /* auth_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = auth_callback_ctocpp.h; sourceTree = "<group>"; };
+		15B79CA180BCF483061802A4 /* translator_test_scoped_client_child_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_scoped_client_child_cpptoc.h; sourceTree = "<group>"; };
 		16FE3FB7DD18232DDF87AE3C /* drag_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = drag_handler_cpptoc.h; sourceTree = "<group>"; };
 		1702ED78E9D3A81599EE6CA0 /* media_observer_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = media_observer_cpptoc.h; sourceTree = "<group>"; };
 		17D90F04C3182FF4D0F15FC8 /* browser_view_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = browser_view_ctocpp.h; sourceTree = "<group>"; };
@@ -595,6 +702,7 @@
 		1B70D987033EB35CEC9CF115 /* panel_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = panel_ctocpp.cc; sourceTree = "<group>"; };
 		1CBC9573B0802554687B230A /* resolve_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resolve_callback_cpptoc.cc; sourceTree = "<group>"; };
 		1CC330B9B3A4E19A47B82322 /* print_settings_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = print_settings_ctocpp.h; sourceTree = "<group>"; };
+		1D05B5D84CB52066F6040213 /* translator_test_ref_ptr_library_child_child_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_ref_ptr_library_child_child_ctocpp.h; sourceTree = "<group>"; };
 		1D463CC3500A87C37C38C4C2 /* media_access_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = media_access_callback_ctocpp.h; sourceTree = "<group>"; };
 		1E3A3C3E44B090AF8D1B288A /* delete_cookies_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = delete_cookies_callback_cpptoc.h; sourceTree = "<group>"; };
 		1E70663153ACC82F84918638 /* dictionary_value_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = dictionary_value_ctocpp.h; sourceTree = "<group>"; };
@@ -604,10 +712,13 @@
 		1F97E639FEED23ED1516F806 /* resource_request_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resource_request_handler_cpptoc.cc; sourceTree = "<group>"; };
 		202D30083EA747174652E640 /* stream_writer_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = stream_writer_ctocpp.h; sourceTree = "<group>"; };
 		209FB2B75E9F8F07D45FDA95 /* component_updater_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = component_updater_ctocpp.cc; sourceTree = "<group>"; };
+		219939C3A72356B1BAE60A02 /* api_version_test_ref_ptr_library_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ref_ptr_library_ctocpp.h; sourceTree = "<group>"; };
 		219B3460A500EA1FE56074DA /* completion_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = completion_callback_cpptoc.cc; sourceTree = "<group>"; };
 		21CF64A347048B9C8DFA8B93 /* base_ref_counted_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = base_ref_counted_cpptoc.h; sourceTree = "<group>"; };
+		221083C7A6E5E440D06881E2 /* test_server_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = test_server_ctocpp.h; sourceTree = "<group>"; };
 		221DB055DEA01A8B1F69460A /* cef_weak_ptr.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_weak_ptr.cc; sourceTree = "<group>"; };
 		22D03A998879350698E83714 /* cef_stream_resource_handler.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_stream_resource_handler.cc; sourceTree = "<group>"; };
+		22D4421CBD2E68918898606A /* translator_test_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_ctocpp.cc; sourceTree = "<group>"; };
 		22D7B5461143D9412C717255 /* request_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = request_ctocpp.h; sourceTree = "<group>"; };
 		232938AA1779642F1528DEE8 /* permission_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = permission_handler_cpptoc.h; sourceTree = "<group>"; };
 		2337CFAAAB29B469E75F0978 /* context_menu_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = context_menu_handler_cpptoc.h; sourceTree = "<group>"; };
@@ -616,6 +727,7 @@
 		25F06CB1AB951AEF4B052E27 /* run_quick_menu_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = run_quick_menu_callback_ctocpp.cc; sourceTree = "<group>"; };
 		26DC5B2835E9C2E333453F24 /* resource_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = resource_handler_cpptoc.h; sourceTree = "<group>"; };
 		273973DB30A5714C25906D72 /* label_button_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = label_button_ctocpp.h; sourceTree = "<group>"; };
+		275CDC5B05B0943C3B5211A2 /* api_version_test_scoped_client_child_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_scoped_client_child_cpptoc.cc; sourceTree = "<group>"; };
 		288ECA4A0A6DBDC8438B6ADD /* value_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = value_ctocpp.h; sourceTree = "<group>"; };
 		28FBF4FCB1D9941F90DA2C4A /* shutdown_checker.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = shutdown_checker.h; sourceTree = "<group>"; };
 		29442F33BAA21F6A9B20626C /* preference_manager_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = preference_manager_ctocpp.h; sourceTree = "<group>"; };
@@ -652,6 +764,7 @@
 		3B3BFE96CB171FC1FDCCDFD0 /* v8_backing_store_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_backing_store_ctocpp.cc; sourceTree = "<group>"; };
 		3BC95DE92B2F8C4B3914FA96 /* waitable_event_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = waitable_event_ctocpp.cc; sourceTree = "<group>"; };
 		3CA8A81FF6518DE383167F90 /* before_download_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = before_download_callback_ctocpp.h; sourceTree = "<group>"; };
+		3CD7E43E65B854118A8B433F /* api_version_test_scoped_library_child_child_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_scoped_library_child_child_ctocpp.h; sourceTree = "<group>"; };
 		3E32FA1F68F64417EB912C2B /* v8_exception_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v8_exception_ctocpp.h; sourceTree = "<group>"; };
 		3E3808E2D02791D59E1098A0 /* thread_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = thread_ctocpp.h; sourceTree = "<group>"; };
 		3E5C1C4EC1AB7322F0BD964C /* task_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = task_cpptoc.cc; sourceTree = "<group>"; };
@@ -659,13 +772,16 @@
 		41AD9B1D4E75851639C0B534 /* waitable_event_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = waitable_event_ctocpp.h; sourceTree = "<group>"; };
 		41C177AE622DC854C36D0CF7 /* registration_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = registration_ctocpp.cc; sourceTree = "<group>"; };
 		42054422EA11F9A7FE55D6AA /* v8_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v8_handler_cpptoc.h; sourceTree = "<group>"; };
+		424E7A83D5B55626ED70C7FF /* api_version_test_ref_ptr_client_child_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ref_ptr_client_child_cpptoc.cc; sourceTree = "<group>"; };
 		433DCCD6AD401AE2252F9253 /* task_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = task_cpptoc.h; sourceTree = "<group>"; };
+		4346260F6BD9FA87FEDC4DD3 /* api_version_test_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ctocpp.h; sourceTree = "<group>"; };
 		439399CE251813FBB4BEB58B /* render_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = render_handler_cpptoc.h; sourceTree = "<group>"; };
 		43A9914C0923F5200611D114 /* focus_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = focus_handler_cpptoc.h; sourceTree = "<group>"; };
 		43B1FDB5DC45F1915D991713 /* v8_exception_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_exception_ctocpp.cc; sourceTree = "<group>"; };
 		4442A5F3B3B1688B7EAE3236 /* cef_message_router_utils.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_message_router_utils.cc; sourceTree = "<group>"; };
 		44AFBD1EC47D899380EC1C51 /* urlrequest_client_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = urlrequest_client_cpptoc.cc; sourceTree = "<group>"; };
 		496AF03DD78FB1307A7F75D6 /* keyboard_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = keyboard_handler_cpptoc.cc; sourceTree = "<group>"; };
+		4972C56E3C7FB29668D7E908 /* test_server_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = test_server_handler_cpptoc.cc; sourceTree = "<group>"; };
 		4BDA2955013CD49CBC02A2F1 /* button_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = button_ctocpp.h; sourceTree = "<group>"; };
 		4D797285BD64F63B30EB919A /* shared_process_message_builder_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = shared_process_message_builder_ctocpp.cc; sourceTree = "<group>"; };
 		4DC61C8EE74CCBABF2A2A72C /* run_context_menu_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = run_context_menu_callback_ctocpp.h; sourceTree = "<group>"; };
@@ -674,7 +790,9 @@
 		51B2D49F5D7DDBA0BE6CEA38 /* stream_writer_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = stream_writer_ctocpp.cc; sourceTree = "<group>"; };
 		51F49A8814C1DF63FBF37EE5 /* browser_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = browser_ctocpp.cc; sourceTree = "<group>"; };
 		51FE4ED09B1080C8052E2B40 /* resource_request_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = resource_request_handler_cpptoc.h; sourceTree = "<group>"; };
+		5296C05DF1A1B01EF45D7CD7 /* api_version_test_scoped_client_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_scoped_client_cpptoc.h; sourceTree = "<group>"; };
 		52BFA6986C92D7111869DD55 /* window_delegate_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = window_delegate_cpptoc.cc; sourceTree = "<group>"; };
+		55FD96D9ABCC2CFAFBED0E93 /* translator_test_scoped_library_child_child_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_scoped_library_child_child_ctocpp.cc; sourceTree = "<group>"; };
 		560BAAF312DA2F336E278FBC /* v8_stack_frame_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_stack_frame_ctocpp.cc; sourceTree = "<group>"; };
 		578913BDE638CC087083407A /* request_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = request_handler_cpptoc.h; sourceTree = "<group>"; };
 		578A854C77D06E8720BCFB3E /* download_item_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = download_item_callback_ctocpp.h; sourceTree = "<group>"; };
@@ -683,11 +801,13 @@
 		5B4277C5BC77FC6D58FC45D3 /* render_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = render_handler_cpptoc.cc; sourceTree = "<group>"; };
 		5B5DACC439A853D5AF94FBA0 /* textfield_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = textfield_ctocpp.h; sourceTree = "<group>"; };
 		5B6D60A3C826EE6DB8EBABC9 /* sslstatus_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = sslstatus_ctocpp.cc; sourceTree = "<group>"; };
+		5B78A46FBC601868CF972D93 /* api_version_test_ref_ptr_client_child_v2_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ref_ptr_client_child_v2_cpptoc.cc; sourceTree = "<group>"; };
 		5B8C60BE1FF59579BD2581A6 /* binary_value_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = binary_value_ctocpp.cc; sourceTree = "<group>"; };
 		5CC765E51BA1CCEC39F17AE2 /* jsdialog_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = jsdialog_handler_cpptoc.h; sourceTree = "<group>"; };
 		5D62926A4165EB85F8F3B5C7 /* run_file_dialog_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = run_file_dialog_callback_cpptoc.cc; sourceTree = "<group>"; };
 		5D9C69E480631847FFC3DAE6 /* thread_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = thread_ctocpp.cc; sourceTree = "<group>"; };
 		5EC3230ADF9C81E9177D785D /* menu_button_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = menu_button_ctocpp.h; sourceTree = "<group>"; };
+		5EF5F8D0B92ADEC555352DEA /* api_version_test_ref_ptr_client_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ref_ptr_client_cpptoc.h; sourceTree = "<group>"; };
 		60737DCCF901F59AA8F9906B /* v8_context_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v8_context_ctocpp.h; sourceTree = "<group>"; };
 		60E8D3F51F83F410CD70C380 /* cef_callback_internal.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_callback_internal.cc; sourceTree = "<group>"; };
 		61279F91C6F766510D2E42EE /* view_delegate_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = view_delegate_cpptoc.h; sourceTree = "<group>"; };
@@ -699,10 +819,13 @@
 		6396C6A1DF6F3F6D6D70CC65 /* domvisitor_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = domvisitor_cpptoc.h; sourceTree = "<group>"; };
 		6496A208C5D0049B3B7AD356 /* ctocpp_scoped.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ctocpp_scoped.h; sourceTree = "<group>"; };
 		64F4C31AC4AE05CE11558D90 /* v8_stack_trace_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_stack_trace_ctocpp.cc; sourceTree = "<group>"; };
+		66E0EC4F729E65B0EEC33F94 /* translator_test_scoped_library_child_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_scoped_library_child_ctocpp.h; sourceTree = "<group>"; };
 		6744CC53C3CC281DBB56A2F6 /* run_context_menu_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = run_context_menu_callback_ctocpp.cc; sourceTree = "<group>"; };
 		677E1A733AF205A3B47FB4E0 /* cef_logging.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_logging.cc; sourceTree = "<group>"; };
 		6786577A3AA1C82ED0FAA0E4 /* menu_model_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = menu_model_ctocpp.h; sourceTree = "<group>"; };
 		67874BA6A506934997BA1D96 /* label_button_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = label_button_ctocpp.cc; sourceTree = "<group>"; };
+		67A7E89272E9DAE09A9FC38D /* translator_test_ref_ptr_client_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_ref_ptr_client_cpptoc.h; sourceTree = "<group>"; };
+		6894C829A337B2615BCA8960 /* api_version_test_scoped_library_child_child_v1_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_scoped_library_child_child_v1_ctocpp.cc; sourceTree = "<group>"; };
 		68F19179F3E0BDECF24809C8 /* navigation_entry_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = navigation_entry_ctocpp.cc; sourceTree = "<group>"; };
 		6A680A9471E41256D6E73BEB /* resource_skip_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = resource_skip_callback_ctocpp.h; sourceTree = "<group>"; };
 		6AB41FE311189BE073F6B2A5 /* cef_atomic_flag.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_atomic_flag.cc; sourceTree = "<group>"; };
@@ -714,21 +837,32 @@
 		6D3564E75F529D2D8C06DA14 /* textfield_delegate_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = textfield_delegate_cpptoc.cc; sourceTree = "<group>"; };
 		6E625972366AF2ADCFE7D72F /* resource_read_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = resource_read_callback_ctocpp.h; sourceTree = "<group>"; };
 		6E6F4C81ECF2F7701238C101 /* display_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = display_ctocpp.h; sourceTree = "<group>"; };
+		70292581FBA8AD069B989E25 /* api_version_test_scoped_library_child_child_v1_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_scoped_library_child_child_v1_ctocpp.h; sourceTree = "<group>"; };
+		70314C86C626922A041DECF1 /* input_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = input_handler_cpptoc.h; sourceTree = "<group>"; };
 		71BD59E09C9428048B6C2AA6 /* callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = callback_ctocpp.h; sourceTree = "<group>"; };
+		71CD19757A83148E8EB80E1E /* api_version_test_ref_ptr_library_child_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ref_ptr_library_child_ctocpp.cc; sourceTree = "<group>"; };
 		722841A6B60926C2471B6264 /* find_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = find_handler_cpptoc.h; sourceTree = "<group>"; };
+		7231A9AD8674B3858D63D7AB /* api_version_test_scoped_library_child_child_v2_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_scoped_library_child_child_v2_ctocpp.h; sourceTree = "<group>"; };
 		729C8188E0853F20BF587D00 /* resource_bundle_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resource_bundle_handler_cpptoc.cc; sourceTree = "<group>"; };
 		72B614003136835C0D64EC46 /* dialog_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = dialog_handler_cpptoc.cc; sourceTree = "<group>"; };
+		751104DAB93C71FEEF07AC7D /* api_version_test_ref_ptr_client_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ref_ptr_client_cpptoc.cc; sourceTree = "<group>"; };
 		75AE5EF155D3225DF25B4BC6 /* cef_closure_task.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_closure_task.cc; sourceTree = "<group>"; };
 		75F90E7B1AE79C6F6271F306 /* print_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = print_handler_cpptoc.h; sourceTree = "<group>"; };
 		760026296A7688BFC85E5E5A /* v8_interceptor_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_interceptor_cpptoc.cc; sourceTree = "<group>"; };
+		766D0E7D775BC62D5BD926D2 /* api_version_test_ref_ptr_library_child_child_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ref_ptr_library_child_child_ctocpp.cc; sourceTree = "<group>"; };
+		769C2E6CB408FF08F4B8390E /* test_server_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = test_server_ctocpp.cc; sourceTree = "<group>"; };
 		78543C8AFD8C4D1F71958C8D /* v8_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_handler_cpptoc.cc; sourceTree = "<group>"; };
 		792929BB0E8E5357AAF4C986 /* layout_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = layout_ctocpp.h; sourceTree = "<group>"; };
+		7A47E7384883C214D0824626 /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ref_ptr_library_child_child_v2_ctocpp.h; sourceTree = "<group>"; };
 		7B225FCA65F24462DB0004F1 /* dev_tools_message_observer_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = dev_tools_message_observer_cpptoc.h; sourceTree = "<group>"; };
 		7B8AE30CFCD679846958F5F2 /* completion_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = completion_callback_cpptoc.h; sourceTree = "<group>"; };
+		7C15EA8D7E1594A845737E91 /* translator_test_ref_ptr_client_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_ref_ptr_client_cpptoc.cc; sourceTree = "<group>"; };
 		7C1B8D366681B9316DE0A0F1 /* image_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = image_ctocpp.cc; sourceTree = "<group>"; };
 		7D5FEADACFA56D98071CE3DD /* read_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = read_handler_cpptoc.h; sourceTree = "<group>"; };
+		7DB22192CC82BA55125C9A7A /* api_version_test_ref_ptr_library_child_child_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ref_ptr_library_child_child_ctocpp.h; sourceTree = "<group>"; };
 		7F32707BCCAF229225C8B539 /* window_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = window_ctocpp.h; sourceTree = "<group>"; };
 		80C0F5C716C3D55C410C45F8 /* button_delegate_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = button_delegate_cpptoc.h; sourceTree = "<group>"; };
+		80E613043D01771A43A5E70B /* translator_test_scoped_library_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_scoped_library_ctocpp.h; sourceTree = "<group>"; };
 		81762BA181C378AC3073DC18 /* wrapper_types.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = wrapper_types.h; sourceTree = "<group>"; };
 		8195A972758D9874EB8EBFD3 /* v8_stack_frame_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v8_stack_frame_ctocpp.h; sourceTree = "<group>"; };
 		81CE9793A5967AE4023C720C /* cpptoc_ref_counted.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = cpptoc_ref_counted.h; sourceTree = "<group>"; };
@@ -744,6 +878,9 @@
 		86190AD7832E624C3B13E94A /* button_delegate_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = button_delegate_cpptoc.cc; sourceTree = "<group>"; };
 		87AE792111E685A8F0BC29A7 /* x509_cert_principal_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = x509_cert_principal_ctocpp.h; sourceTree = "<group>"; };
 		884A79EE94F42CD071C46895 /* menu_model_delegate_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = menu_model_delegate_cpptoc.h; sourceTree = "<group>"; };
+		8886CE64DCA77B9C2032ADB4 /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ref_ptr_library_child_child_v1_ctocpp.cc; sourceTree = "<group>"; };
+		8940BA64B492A9C0469558DC /* capture_browser_window_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = capture_browser_window_callback_cpptoc.cc; sourceTree = "<group>"; };
+		8AD388500E3202DC5B10C03F /* translator_test_ref_ptr_library_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_ref_ptr_library_ctocpp.h; sourceTree = "<group>"; };
 		8B4481D714B282A97FF62A6C /* accessibility_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = accessibility_handler_cpptoc.h; sourceTree = "<group>"; };
 		8B46A9BD909ED548ED1EEC4E /* jsdialog_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = jsdialog_callback_ctocpp.cc; sourceTree = "<group>"; };
 		8B9FC97122054B9BF7228599 /* cef_message_router.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_message_router.cc; sourceTree = "<group>"; };
@@ -751,6 +888,7 @@
 		8BB42CF60762B84DC231A317 /* xml_reader_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = xml_reader_ctocpp.cc; sourceTree = "<group>"; };
 		8CAAC83C4B68DF617225885B /* string_visitor_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = string_visitor_cpptoc.h; sourceTree = "<group>"; };
 		8F3405D57B8480A070BA5ED1 /* media_route_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = media_route_ctocpp.cc; sourceTree = "<group>"; };
+		8FB0AB234252726368CCC03E /* test_server_connection_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = test_server_connection_ctocpp.h; sourceTree = "<group>"; };
 		8FDA55CEDC39825B7D3B11E2 /* context_menu_params_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = context_menu_params_ctocpp.cc; sourceTree = "<group>"; };
 		90876B1F8E34A9EB80A5D0CE /* shared_memory_region_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = shared_memory_region_ctocpp.cc; sourceTree = "<group>"; };
 		91DE324BB86434FB862E76E5 /* drag_data_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = drag_data_ctocpp.h; sourceTree = "<group>"; };
@@ -760,21 +898,29 @@
 		9391875C02C547FF9732EB35 /* box_layout_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = box_layout_ctocpp.h; sourceTree = "<group>"; };
 		93D671734A39D2E414878C47 /* component_update_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = component_update_callback_cpptoc.h; sourceTree = "<group>"; };
 		94E3D88BB29231BA77DE5F40 /* request_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = request_ctocpp.cc; sourceTree = "<group>"; };
+		966310010917EBB9F261DA1D /* translator_test_scoped_library_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_scoped_library_ctocpp.cc; sourceTree = "<group>"; };
 		970CB3041A558454E1562A95 /* resource_read_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resource_read_callback_ctocpp.cc; sourceTree = "<group>"; };
 		9823E42DF01AF38B9BC4AD44 /* file_dialog_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = file_dialog_callback_ctocpp.cc; sourceTree = "<group>"; };
 		987A04EFF166B1FAA441FC66 /* preference_manager_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = preference_manager_ctocpp.cc; sourceTree = "<group>"; };
+		98916324B02C252AFC8C1E1E /* api_version_test_scoped_client_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_scoped_client_cpptoc.cc; sourceTree = "<group>"; };
+		98A233BFE87E6BCC47C0914C /* api_version_test_scoped_library_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_scoped_library_ctocpp.h; sourceTree = "<group>"; };
 		99FBF6F2040CC9C58B29991E /* response_filter_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = response_filter_cpptoc.h; sourceTree = "<group>"; };
 		9A0F403F12763B4357047901 /* browser_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = browser_ctocpp.h; sourceTree = "<group>"; };
 		9A3FC9589C9D220A115C6B58 /* urlrequest_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = urlrequest_ctocpp.cc; sourceTree = "<group>"; };
+		9A4EFF691E6D0E8F8C6C6581 /* translator_test_scoped_client_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_scoped_client_cpptoc.h; sourceTree = "<group>"; };
 		9A9A251779FBC4AF8DB683CC /* domnode_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = domnode_ctocpp.h; sourceTree = "<group>"; };
 		9B0AB08BFB91BDBD2F8EC24F /* x509_certificate_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = x509_certificate_ctocpp.h; sourceTree = "<group>"; };
+		9D717B5596ECD43683D7B7B0 /* translator_test_scoped_library_child_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_scoped_library_child_ctocpp.cc; sourceTree = "<group>"; };
 		9E333D548BDFC140C046E1FF /* resource_bundle_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resource_bundle_ctocpp.cc; sourceTree = "<group>"; };
+		9E6CFED9039A2AFDDDFBD8B0 /* input_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = input_handler_cpptoc.cc; sourceTree = "<group>"; };
+		9E8BCEC54D32B0593EDFD675 /* test_server_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = test_server_handler_cpptoc.h; sourceTree = "<group>"; };
 		9E9923FCBA6C1D0AE7111421 /* browser_process_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = browser_process_handler_cpptoc.h; sourceTree = "<group>"; };
 		9FD5BAEF41A3E0C10CA19BDF /* media_sink_device_info_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = media_sink_device_info_callback_cpptoc.h; sourceTree = "<group>"; };
 		9FF78326DD8DD13C6A62044A /* media_observer_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = media_observer_cpptoc.cc; sourceTree = "<group>"; };
 		A00E0635C8BE1B82E8D2BFA1 /* resource_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resource_handler_cpptoc.cc; sourceTree = "<group>"; };
 		A2397D571F8D7D87E99B086F /* write_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = write_handler_cpptoc.h; sourceTree = "<group>"; };
 		A32A4C26DC5996A03606EA31 /* media_route_create_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = media_route_create_callback_cpptoc.h; sourceTree = "<group>"; };
+		A4B9C28293B675B13704A38F /* capture_browser_window_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = capture_browser_window_callback_cpptoc.h; sourceTree = "<group>"; };
 		A555185BC65DE95D9523CAD8 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
 		A63047B3ECC60740DCD56503 /* cef_resource_manager.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_resource_manager.cc; sourceTree = "<group>"; };
 		A7A34B317FCC585055E2E1F7 /* navigation_entry_visitor_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = navigation_entry_visitor_cpptoc.h; sourceTree = "<group>"; };
@@ -794,6 +940,7 @@
 		B1D95792CD5748A3C949FC04 /* download_image_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = download_image_callback_cpptoc.h; sourceTree = "<group>"; };
 		B30F008E55AEE65BF743DBA4 /* print_job_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = print_job_callback_ctocpp.cc; sourceTree = "<group>"; };
 		B432FDB89000F95429255608 /* command_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = command_handler_cpptoc.h; sourceTree = "<group>"; };
+		B45954BB5DBF4DD37EB96E6B /* translator_test_ref_ptr_client_child_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_ref_ptr_client_child_cpptoc.h; sourceTree = "<group>"; };
 		B5B5542AB8A4FEC4B98F2405 /* menu_button_delegate_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = menu_button_delegate_cpptoc.cc; sourceTree = "<group>"; };
 		B7C3957CFAFAD6B81F63F093 /* media_access_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = media_access_callback_ctocpp.cc; sourceTree = "<group>"; };
 		B7F1F0F953332214D8CC2B2E /* v8_context_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_context_ctocpp.cc; sourceTree = "<group>"; };
@@ -806,6 +953,7 @@
 		BC695D041C37FCD7170E4231 /* panel_delegate_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = panel_delegate_cpptoc.cc; sourceTree = "<group>"; };
 		BD27E76A64F9E432882B63A0 /* menu_button_delegate_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = menu_button_delegate_cpptoc.h; sourceTree = "<group>"; };
 		BD81722123C8DB9D94E3764C /* menu_model_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = menu_model_ctocpp.cc; sourceTree = "<group>"; };
+		BDBD49CE6341AF19076BD7F2 /* translator_test_ref_ptr_library_child_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_ref_ptr_library_child_ctocpp.cc; sourceTree = "<group>"; };
 		BE0DA9BC41860E53C5F5F110 /* image_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = image_ctocpp.h; sourceTree = "<group>"; };
 		BE61B9214032F08691F416C6 /* file_dialog_callback_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = file_dialog_callback_ctocpp.h; sourceTree = "<group>"; };
 		BE7639BE97BD48D5D9AB140B /* client_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = client_cpptoc.cc; sourceTree = "<group>"; };
@@ -813,6 +961,9 @@
 		C0B49D7F19E8CEA40EA60AF8 /* auth_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = auth_callback_ctocpp.cc; sourceTree = "<group>"; };
 		C0C31AB74DBF607B31CA8CD3 /* component_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = component_ctocpp.h; sourceTree = "<group>"; };
 		C0D930D86DDFB48BEE537EBF /* request_context_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = request_context_handler_cpptoc.h; sourceTree = "<group>"; };
+		C1503E715A411CF952F5B305 /* api_version_test_scoped_library_child_child_v2_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_scoped_library_child_child_v2_ctocpp.cc; sourceTree = "<group>"; };
+		C1E0C165799490B6480BBBB5 /* api_version_test_scoped_library_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_scoped_library_ctocpp.cc; sourceTree = "<group>"; };
+		C27AC5EFC0769CCA11212E8A /* translator_test_scoped_client_child_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_scoped_client_child_cpptoc.cc; sourceTree = "<group>"; };
 		C2A428B6E5F2AD3C1FBBA838 /* button_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = button_ctocpp.cc; sourceTree = "<group>"; };
 		C42173D954174E42BA4BD4F3 /* ChromiumKitHelper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChromiumKitHelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C42784C5395E2C716B1D50F6 /* display_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = display_handler_cpptoc.cc; sourceTree = "<group>"; };
@@ -827,6 +978,7 @@
 		CD5B8E1A77EB7206CA2568D0 /* panel_delegate_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = panel_delegate_cpptoc.h; sourceTree = "<group>"; };
 		CD613AC34A2295838261E691 /* print_settings_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = print_settings_ctocpp.cc; sourceTree = "<group>"; };
 		CE42C1D9CA4A9B9BBDE5993C /* menu_button_pressed_lock_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = menu_button_pressed_lock_ctocpp.h; sourceTree = "<group>"; };
+		CE4EC6339E140B9E783EA3C8 /* test_server_connection_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = test_server_connection_ctocpp.cc; sourceTree = "<group>"; };
 		CEA1B2DFC5CCD93DB29A9191 /* cef_zip_archive.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cef_zip_archive.cc; sourceTree = "<group>"; };
 		CF7C3B04D3CB4D84792B5AB6 /* process_message_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = process_message_ctocpp.h; sourceTree = "<group>"; };
 		CFBC9F3E0917E6EDD7109107 /* task_manager_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = task_manager_ctocpp.cc; sourceTree = "<group>"; };
@@ -844,6 +996,7 @@
 		D54F5E7668B5CE5E5BDD35C6 /* permission_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = permission_handler_cpptoc.cc; sourceTree = "<group>"; };
 		D5E782C91046F72B31D6CF62 /* v8_accessor_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v8_accessor_cpptoc.h; sourceTree = "<group>"; };
 		D61DF1F03E0AE1B1A9D8AF72 /* request_context_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = request_context_ctocpp.cc; sourceTree = "<group>"; };
+		D633491D458F8805116B3B7A /* api_version_test_ref_ptr_client_child_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ref_ptr_client_child_cpptoc.h; sourceTree = "<group>"; };
 		D6C98C6F6A3AA2750D21ED82 /* media_router_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = media_router_ctocpp.cc; sourceTree = "<group>"; };
 		D6CBB3B9E2E93C5D6BBB17A2 /* string_visitor_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = string_visitor_cpptoc.cc; sourceTree = "<group>"; };
 		D6D49F616618CD65374DD768 /* render_process_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = render_process_handler_cpptoc.cc; sourceTree = "<group>"; };
@@ -851,11 +1004,15 @@
 		D7D47A66785B7992FB5A917A /* domdocument_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = domdocument_ctocpp.h; sourceTree = "<group>"; };
 		D86B72BC7DAEAD16A7D5C380 /* libcef_dll_dylib.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = libcef_dll_dylib.cc; sourceTree = "<group>"; };
 		D894F91D446BD7E4C7B0A897 /* ApplicationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ApplicationServices.framework; path = System/Library/Frameworks/ApplicationServices.framework; sourceTree = SDKROOT; };
+		D9769CFE7D8E87A54E09C551 /* api_version_test_ref_ptr_client_child_v2_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ref_ptr_client_child_v2_cpptoc.h; sourceTree = "<group>"; };
 		DC4825B362BD73E1CD2CD471 /* pdf_print_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = pdf_print_callback_cpptoc.cc; sourceTree = "<group>"; };
+		DD3E668FF66EA6EE5C4A06B2 /* api_version_test_scoped_library_child_child_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_scoped_library_child_child_ctocpp.cc; sourceTree = "<group>"; };
 		DD5B3BF21522632DC574CEF1 /* unresponsive_process_callback_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = unresponsive_process_callback_ctocpp.cc; sourceTree = "<group>"; };
 		DDBC7520A007B2C6DACD2D73 /* download_image_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = download_image_callback_cpptoc.cc; sourceTree = "<group>"; };
+		DDDD7E4C4674268A44FA4AD5 /* translator_test_ref_ptr_library_child_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_ref_ptr_library_child_ctocpp.h; sourceTree = "<group>"; };
 		DE45A76FB1A2D5C532D26EA5 /* panel_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = panel_ctocpp.h; sourceTree = "<group>"; };
 		DF25245EF8AA0DFD2EF0BB7C /* sslinfo_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = sslinfo_ctocpp.cc; sourceTree = "<group>"; };
+		DFC46CAE907FC910A07C3EDE /* api_version_test_scoped_library_child_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_scoped_library_child_ctocpp.cc; sourceTree = "<group>"; };
 		E1211BADA6A97E56BDD1AF3F /* set_cookie_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = set_cookie_callback_cpptoc.cc; sourceTree = "<group>"; };
 		E123C766633AD269B8B9CE97 /* write_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = write_handler_cpptoc.cc; sourceTree = "<group>"; };
 		E1E179D5D0A219799245FB27 /* template_util.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = template_util.h; sourceTree = "<group>"; };
@@ -879,8 +1036,14 @@
 		ECB924E61111E45B2B6F2664 /* post_data_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = post_data_ctocpp.h; sourceTree = "<group>"; };
 		ED202729EF1B04B4FE62041B /* registration_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = registration_ctocpp.h; sourceTree = "<group>"; };
 		EE528D913DCE0DF84A174675 /* v8_accessor_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_accessor_cpptoc.cc; sourceTree = "<group>"; };
+		EE8D05BFD37253156E765BA9 /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ref_ptr_library_child_child_v1_ctocpp.h; sourceTree = "<group>"; };
+		EEC228209F5DE498B8C392C2 /* api_version_test_scoped_library_child_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_scoped_library_child_ctocpp.h; sourceTree = "<group>"; };
 		EEDD1FF24C64E24BE55766C0 /* run_file_dialog_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = run_file_dialog_callback_cpptoc.h; sourceTree = "<group>"; };
+		EF1EF49DBBE01451E5C47EAF /* translator_test_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = translator_test_ctocpp.h; sourceTree = "<group>"; };
+		F0C48C5ED39E8BC44878CF93 /* translator_test_ref_ptr_client_child_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = translator_test_ref_ptr_client_child_cpptoc.cc; sourceTree = "<group>"; };
+		F272821E38AFE1709C65CCEC /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ref_ptr_library_child_child_v2_ctocpp.cc; sourceTree = "<group>"; };
 		F436A19E3BBF5DA6654FC40E /* v8_array_buffer_release_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = v8_array_buffer_release_callback_cpptoc.cc; sourceTree = "<group>"; };
+		F467B888D549DFB931A771B7 /* api_version_test_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = api_version_test_ctocpp.cc; sourceTree = "<group>"; };
 		F46F91454FC7A641714019F7 /* fill_layout_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = fill_layout_ctocpp.h; sourceTree = "<group>"; };
 		F487E2EA48517E914A05C322 /* v8_array_buffer_release_callback_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v8_array_buffer_release_callback_cpptoc.h; sourceTree = "<group>"; };
 		F52685BEE117EEC1C6CFF9D3 /* download_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = download_handler_cpptoc.cc; sourceTree = "<group>"; };
@@ -898,12 +1061,14 @@
 		FB1BC0433122732A78EA7E47 /* component_update_callback_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = component_update_callback_cpptoc.cc; sourceTree = "<group>"; };
 		FB1BD402CB692A52A8BE3F85 /* zip_reader_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = zip_reader_ctocpp.h; sourceTree = "<group>"; };
 		FBA1D15BAF927578A6E0DEB9 /* window_ctocpp.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = window_ctocpp.cc; sourceTree = "<group>"; };
+		FBA9287FAA69AB95F445CE66 /* api_version_test_scoped_client_child_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_scoped_client_child_cpptoc.h; sourceTree = "<group>"; };
 		FBF6270D51D8A16FFA3614D7 /* response_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = response_ctocpp.h; sourceTree = "<group>"; };
 		FCAB0129656CDE453414CE9D /* drag_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = drag_handler_cpptoc.cc; sourceTree = "<group>"; };
 		FCC8522ADFADD3925630DBEB /* view_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = view_ctocpp.h; sourceTree = "<group>"; };
 		FCE0557E50F67F7E82585442 /* stream_reader_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = stream_reader_ctocpp.h; sourceTree = "<group>"; };
 		FD2289352DEB91D93A52F43B /* life_span_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = life_span_handler_cpptoc.cc; sourceTree = "<group>"; };
 		FD3FE4C816512BFE376F4C2E /* sslstatus_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sslstatus_ctocpp.h; sourceTree = "<group>"; };
+		FD97454E54F3EDDC06F44629 /* api_version_test_ref_ptr_library_child_ctocpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = api_version_test_ref_ptr_library_child_ctocpp.h; sourceTree = "<group>"; };
 		FE83D000E463C2C528798A7A /* browser_process_handler_cpptoc.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = browser_process_handler_cpptoc.cc; sourceTree = "<group>"; };
 		FE960DCCE5C23ADEBA3DC71B /* transfer_util.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = transfer_util.cc; sourceTree = "<group>"; };
 		FF2479C0955BBCACE0F1418C /* server_handler_cpptoc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = server_handler_cpptoc.h; sourceTree = "<group>"; };
@@ -949,6 +1114,53 @@
 				D05058939C558E4CD809167A /* wrapper */,
 			);
 			path = libcef_dll;
+			sourceTree = "<group>";
+		};
+		1327F3F4F1A0DD83AA870BBD /* test */ = {
+			isa = PBXGroup;
+			children = (
+				F467B888D549DFB931A771B7 /* api_version_test_ctocpp.cc */,
+				4346260F6BD9FA87FEDC4DD3 /* api_version_test_ctocpp.h */,
+				766D0E7D775BC62D5BD926D2 /* api_version_test_ref_ptr_library_child_child_ctocpp.cc */,
+				7DB22192CC82BA55125C9A7A /* api_version_test_ref_ptr_library_child_child_ctocpp.h */,
+				8886CE64DCA77B9C2032ADB4 /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.cc */,
+				EE8D05BFD37253156E765BA9 /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.h */,
+				F272821E38AFE1709C65CCEC /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.cc */,
+				7A47E7384883C214D0824626 /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.h */,
+				71CD19757A83148E8EB80E1E /* api_version_test_ref_ptr_library_child_ctocpp.cc */,
+				FD97454E54F3EDDC06F44629 /* api_version_test_ref_ptr_library_child_ctocpp.h */,
+				0B3A3A0D02E12997619E12C0 /* api_version_test_ref_ptr_library_ctocpp.cc */,
+				219939C3A72356B1BAE60A02 /* api_version_test_ref_ptr_library_ctocpp.h */,
+				DD3E668FF66EA6EE5C4A06B2 /* api_version_test_scoped_library_child_child_ctocpp.cc */,
+				3CD7E43E65B854118A8B433F /* api_version_test_scoped_library_child_child_ctocpp.h */,
+				6894C829A337B2615BCA8960 /* api_version_test_scoped_library_child_child_v1_ctocpp.cc */,
+				70292581FBA8AD069B989E25 /* api_version_test_scoped_library_child_child_v1_ctocpp.h */,
+				C1503E715A411CF952F5B305 /* api_version_test_scoped_library_child_child_v2_ctocpp.cc */,
+				7231A9AD8674B3858D63D7AB /* api_version_test_scoped_library_child_child_v2_ctocpp.h */,
+				DFC46CAE907FC910A07C3EDE /* api_version_test_scoped_library_child_ctocpp.cc */,
+				EEC228209F5DE498B8C392C2 /* api_version_test_scoped_library_child_ctocpp.h */,
+				C1E0C165799490B6480BBBB5 /* api_version_test_scoped_library_ctocpp.cc */,
+				98A233BFE87E6BCC47C0914C /* api_version_test_scoped_library_ctocpp.h */,
+				CE4EC6339E140B9E783EA3C8 /* test_server_connection_ctocpp.cc */,
+				8FB0AB234252726368CCC03E /* test_server_connection_ctocpp.h */,
+				769C2E6CB408FF08F4B8390E /* test_server_ctocpp.cc */,
+				221083C7A6E5E440D06881E2 /* test_server_ctocpp.h */,
+				22D4421CBD2E68918898606A /* translator_test_ctocpp.cc */,
+				EF1EF49DBBE01451E5C47EAF /* translator_test_ctocpp.h */,
+				015EE79D1ED2263A085BF0B3 /* translator_test_ref_ptr_library_child_child_ctocpp.cc */,
+				1D05B5D84CB52066F6040213 /* translator_test_ref_ptr_library_child_child_ctocpp.h */,
+				BDBD49CE6341AF19076BD7F2 /* translator_test_ref_ptr_library_child_ctocpp.cc */,
+				DDDD7E4C4674268A44FA4AD5 /* translator_test_ref_ptr_library_child_ctocpp.h */,
+				058EA59DC182B702F4931AEA /* translator_test_ref_ptr_library_ctocpp.cc */,
+				8AD388500E3202DC5B10C03F /* translator_test_ref_ptr_library_ctocpp.h */,
+				55FD96D9ABCC2CFAFBED0E93 /* translator_test_scoped_library_child_child_ctocpp.cc */,
+				0CEA984FAF4EB7610917197C /* translator_test_scoped_library_child_child_ctocpp.h */,
+				9D717B5596ECD43683D7B7B0 /* translator_test_scoped_library_child_ctocpp.cc */,
+				66E0EC4F729E65B0EEC33F94 /* translator_test_scoped_library_child_ctocpp.h */,
+				966310010917EBB9F261DA1D /* translator_test_scoped_library_ctocpp.cc */,
+				80E613043D01771A43A5E70B /* translator_test_scoped_library_ctocpp.h */,
+			);
+			path = test;
 			sourceTree = "<group>";
 		};
 		318ADD4B096E873EE379A0EA /* CEF */ = {
@@ -1092,6 +1304,8 @@
 				43A9914C0923F5200611D114 /* focus_handler_cpptoc.h */,
 				1F224F73EFD1891AF3E6A419 /* frame_handler_cpptoc.cc */,
 				198BCD78F9D449CF0E923593 /* frame_handler_cpptoc.h */,
+				9E6CFED9039A2AFDDDFBD8B0 /* input_handler_cpptoc.cc */,
+				70314C86C626922A041DECF1 /* input_handler_cpptoc.h */,
 				0DB8087979DB2B7C0E5D2290 /* jsdialog_handler_cpptoc.cc */,
 				5CC765E51BA1CCEC39F17AE2 /* jsdialog_handler_cpptoc.h */,
 				496AF03DD78FB1307A7F75D6 /* keyboard_handler_cpptoc.cc */,
@@ -1164,9 +1378,41 @@
 				0B966F88204BE81771C092A2 /* v8_interceptor_cpptoc.h */,
 				E123C766633AD269B8B9CE97 /* write_handler_cpptoc.cc */,
 				A2397D571F8D7D87E99B086F /* write_handler_cpptoc.h */,
+				9674D69A28D73F3504143228 /* test */,
 				B43B938AFC9FB6DEA879D73E /* views */,
 			);
 			path = cpptoc;
+			sourceTree = "<group>";
+		};
+		9674D69A28D73F3504143228 /* test */ = {
+			isa = PBXGroup;
+			children = (
+				424E7A83D5B55626ED70C7FF /* api_version_test_ref_ptr_client_child_cpptoc.cc */,
+				D633491D458F8805116B3B7A /* api_version_test_ref_ptr_client_child_cpptoc.h */,
+				5B78A46FBC601868CF972D93 /* api_version_test_ref_ptr_client_child_v2_cpptoc.cc */,
+				D9769CFE7D8E87A54E09C551 /* api_version_test_ref_ptr_client_child_v2_cpptoc.h */,
+				751104DAB93C71FEEF07AC7D /* api_version_test_ref_ptr_client_cpptoc.cc */,
+				5EF5F8D0B92ADEC555352DEA /* api_version_test_ref_ptr_client_cpptoc.h */,
+				275CDC5B05B0943C3B5211A2 /* api_version_test_scoped_client_child_cpptoc.cc */,
+				FBA9287FAA69AB95F445CE66 /* api_version_test_scoped_client_child_cpptoc.h */,
+				094C880D4CBCB57DDE6F03F1 /* api_version_test_scoped_client_child_v2_cpptoc.cc */,
+				0AC2114660702B0F3C449FA9 /* api_version_test_scoped_client_child_v2_cpptoc.h */,
+				98916324B02C252AFC8C1E1E /* api_version_test_scoped_client_cpptoc.cc */,
+				5296C05DF1A1B01EF45D7CD7 /* api_version_test_scoped_client_cpptoc.h */,
+				8940BA64B492A9C0469558DC /* capture_browser_window_callback_cpptoc.cc */,
+				A4B9C28293B675B13704A38F /* capture_browser_window_callback_cpptoc.h */,
+				4972C56E3C7FB29668D7E908 /* test_server_handler_cpptoc.cc */,
+				9E8BCEC54D32B0593EDFD675 /* test_server_handler_cpptoc.h */,
+				F0C48C5ED39E8BC44878CF93 /* translator_test_ref_ptr_client_child_cpptoc.cc */,
+				B45954BB5DBF4DD37EB96E6B /* translator_test_ref_ptr_client_child_cpptoc.h */,
+				7C15EA8D7E1594A845737E91 /* translator_test_ref_ptr_client_cpptoc.cc */,
+				67A7E89272E9DAE09A9FC38D /* translator_test_ref_ptr_client_cpptoc.h */,
+				C27AC5EFC0769CCA11212E8A /* translator_test_scoped_client_child_cpptoc.cc */,
+				15B79CA180BCF483061802A4 /* translator_test_scoped_client_child_cpptoc.h */,
+				0C1172820CD9F2026E3EC663 /* translator_test_scoped_client_cpptoc.cc */,
+				9A4EFF691E6D0E8F8C6C6581 /* translator_test_scoped_client_cpptoc.h */,
+			);
+			path = test;
 			sourceTree = "<group>";
 		};
 		9866C06EEF38207226973743 /* ctocpp */ = {
@@ -1320,6 +1566,7 @@
 				37C1FFAEB300D263909D6975 /* xml_reader_ctocpp.h */,
 				9324C9297B44D8CFE79C8E53 /* zip_reader_ctocpp.cc */,
 				FB1BD402CB692A52A8BE3F85 /* zip_reader_ctocpp.h */,
+				1327F3F4F1A0DD83AA870BBD /* test */,
 				445FDCE41A60EA2EE3BF0337 /* views */,
 			);
 			path = ctocpp;
@@ -1471,7 +1718,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 				};
 			};
@@ -1509,6 +1756,23 @@
 			buildActionMask = 2147483647;
 			files = (
 				4635F43F812581507718F5A0 /* accessibility_handler_cpptoc.cc in Sources */,
+				CFAFCBE549A61F22D4B1050D /* api_version_test_ctocpp.cc in Sources */,
+				4DAF15F1E0BDCACC7D163D3A /* api_version_test_ref_ptr_client_child_cpptoc.cc in Sources */,
+				2A920716656F0EFC550BAE12 /* api_version_test_ref_ptr_client_child_v2_cpptoc.cc in Sources */,
+				248F74E6F9FCFEFF3E13565C /* api_version_test_ref_ptr_client_cpptoc.cc in Sources */,
+				AF856E95199F96019DE24F5D /* api_version_test_ref_ptr_library_child_child_ctocpp.cc in Sources */,
+				57F1DA64E53AA570868E3D7D /* api_version_test_ref_ptr_library_child_child_v1_ctocpp.cc in Sources */,
+				78DE3F723D1BE223D54825A7 /* api_version_test_ref_ptr_library_child_child_v2_ctocpp.cc in Sources */,
+				EC8B5ECF5417331E3FFD7D96 /* api_version_test_ref_ptr_library_child_ctocpp.cc in Sources */,
+				946E4CD58EDD4B3EFD5C507D /* api_version_test_ref_ptr_library_ctocpp.cc in Sources */,
+				08A123401D7A1917E49CE475 /* api_version_test_scoped_client_child_cpptoc.cc in Sources */,
+				E5CCC715C757085635869669 /* api_version_test_scoped_client_child_v2_cpptoc.cc in Sources */,
+				278ECDD6CAE44E8359C11B7D /* api_version_test_scoped_client_cpptoc.cc in Sources */,
+				95C7EFF95681C11798ECC865 /* api_version_test_scoped_library_child_child_ctocpp.cc in Sources */,
+				430A6BCABDC357946B29D16B /* api_version_test_scoped_library_child_child_v1_ctocpp.cc in Sources */,
+				EFAA4641EDFD84DB947AD59E /* api_version_test_scoped_library_child_child_v2_ctocpp.cc in Sources */,
+				5373CD08FDCB23696D6E0BA1 /* api_version_test_scoped_library_child_ctocpp.cc in Sources */,
+				A7F8EB706478B4E1466A8CFB /* api_version_test_scoped_library_ctocpp.cc in Sources */,
 				0AF505A85FF35EA430970D09 /* app_cpptoc.cc in Sources */,
 				7BC3FE298440216B58AF5E27 /* audio_handler_cpptoc.cc in Sources */,
 				F40286E9CEA1399A91AB8599 /* auth_callback_ctocpp.cc in Sources */,
@@ -1525,6 +1789,7 @@
 				BC7B28663B9E91E72DA127E7 /* button_ctocpp.cc in Sources */,
 				98041FC1F1B795C685A8C619 /* button_delegate_cpptoc.cc in Sources */,
 				51DFAF23CAF783DF2BF48E92 /* callback_ctocpp.cc in Sources */,
+				85792D7C127A23EC9D392B52 /* capture_browser_window_callback_cpptoc.cc in Sources */,
 				C39904B32DBC142AFD3C8A68 /* cef_atomic_flag.cc in Sources */,
 				83C5E28FA800ACBB8CAB8B7F /* cef_byte_read_handler.cc in Sources */,
 				461FE4FE3CCE9BA09906D27E /* cef_callback_helpers.cc in Sources */,
@@ -1580,6 +1845,7 @@
 				BA2AC93A750D3DB1EF28557A /* frame_ctocpp.cc in Sources */,
 				BDCD2AB1E2F98E5AFB56DFB2 /* frame_handler_cpptoc.cc in Sources */,
 				C8813F22F37F513E8A270B96 /* image_ctocpp.cc in Sources */,
+				669BBADDED40935BA1FF57FF /* input_handler_cpptoc.cc in Sources */,
 				272CB8D8445149EAC68EF469 /* jsdialog_callback_ctocpp.cc in Sources */,
 				338F6DF28C31D807F4FAA52B /* jsdialog_handler_cpptoc.cc in Sources */,
 				6F58901243B001F2F16B6955 /* keyboard_handler_cpptoc.cc in Sources */,
@@ -1661,10 +1927,24 @@
 				5E23B8F626BDFED2AD3239E5 /* task_cpptoc.cc in Sources */,
 				527977EA933D16D41F024D48 /* task_manager_ctocpp.cc in Sources */,
 				C8B2D57ECAC29B7CD9CECFE7 /* task_runner_ctocpp.cc in Sources */,
+				84ACD305134B83BC49D1626F /* test_server_connection_ctocpp.cc in Sources */,
+				4F844BF77A5FF0D5AB7BF23E /* test_server_ctocpp.cc in Sources */,
+				FDF27EA39C549183E9D6D186 /* test_server_handler_cpptoc.cc in Sources */,
 				59CE560DB7086504858E2D61 /* textfield_ctocpp.cc in Sources */,
 				EFBAE8F828D4280333906D8D /* textfield_delegate_cpptoc.cc in Sources */,
 				6633F89CCBAC6586C8939CAC /* thread_ctocpp.cc in Sources */,
 				881A83D2B370A9D2B293B649 /* transfer_util.cc in Sources */,
+				02D4E264309031B53F0B4494 /* translator_test_ctocpp.cc in Sources */,
+				84784F7CAE5619B77A488585 /* translator_test_ref_ptr_client_child_cpptoc.cc in Sources */,
+				AC4A754D6DAA79A7194C03B0 /* translator_test_ref_ptr_client_cpptoc.cc in Sources */,
+				1687E3EB2FC3125F680E26D9 /* translator_test_ref_ptr_library_child_child_ctocpp.cc in Sources */,
+				BDE9591B9DDB3FA5BBFCF743 /* translator_test_ref_ptr_library_child_ctocpp.cc in Sources */,
+				D1882A3A35A43B9D7248A937 /* translator_test_ref_ptr_library_ctocpp.cc in Sources */,
+				BCD3CDA5C1A4AA6A287A5E43 /* translator_test_scoped_client_child_cpptoc.cc in Sources */,
+				B1E957337F641CBE2CF85E3A /* translator_test_scoped_client_cpptoc.cc in Sources */,
+				38FE8A50563CB5487C0647F4 /* translator_test_scoped_library_child_child_ctocpp.cc in Sources */,
+				DB70F34E18D36F82503234D0 /* translator_test_scoped_library_child_ctocpp.cc in Sources */,
+				1A812E161E2BE06FD3633993 /* translator_test_scoped_library_ctocpp.cc in Sources */,
 				DB24BA4D5668290E5CB6754A /* unresponsive_process_callback_ctocpp.cc in Sources */,
 				17C3A7787F83266C6FBD9B66 /* urlrequest_client_cpptoc.cc in Sources */,
 				329AA4C49036D22D6449FF04 /* urlrequest_ctocpp.cc in Sources */,
