@@ -2,10 +2,18 @@ name: Update CEF
 
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild even if the open automation/update-cef PR already carries the latest CEF version"
+        type: boolean
+        default: false
   schedule:
     - cron: "23 16 * * *"
 
 permissions:
+  # actions: write lets GITHUB_TOKEN dispatch CI/CodeQL on the update branch;
+  # pull_request runs triggered by GITHUB_TOKEN-authored PRs never start on their own.
+  actions: write
   contents: write
   pull-requests: write
 
@@ -21,29 +29,53 @@ jobs:
       - name: Check out sources
         uses: actions/checkout@v7
 
-      - name: Install CI dependencies
-        run: ./scripts/install_ci_dependencies.sh
-
-      - name: Show toolchain
-        run: |
-          xcodebuild -version
-          swift --version
-          python3 --version
-
+      # Resolve versions before installing anything so the common "nothing to do"
+      # path exits in well under a minute.
       - name: Resolve current and latest CEF versions
         id: versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force || false }}
+          UPDATE_BRANCH: automation/update-cef
         run: |
           CURRENT_VERSION="$(python3 scripts/resolve_latest_cef.py --current-file scripts/cef_version.sh --print-current)"
           LATEST_VERSION="$(python3 scripts/resolve_latest_cef.py)"
           echo "current=${CURRENT_VERSION}" >> "$GITHUB_OUTPUT"
           echo "latest=${LATEST_VERSION}" >> "$GITHUB_OUTPUT"
+
           if [[ "${CURRENT_VERSION}" == "${LATEST_VERSION}" ]]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "Stable CEF is already up to date at ${CURRENT_VERSION}"
-          else
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-            echo "New stable CEF version available: ${CURRENT_VERSION} -> ${LATEST_VERSION}"
+            exit 0
           fi
+          echo "New stable CEF version available: ${CURRENT_VERSION} -> ${LATEST_VERSION}"
+
+          # Skip the rebuild when the open update PR already carries this version;
+          # otherwise every daily run would rebuild, re-upload and force-push the same thing.
+          PENDING_PR="$(gh pr list --repo "${GITHUB_REPOSITORY}" --head "${UPDATE_BRANCH}" --base "${GITHUB_REF_NAME}" \
+            --state open --json number --jq '.[0].number // empty')"
+          if [[ -n "${PENDING_PR}" && "${FORCE}" != "true" ]]; then
+            git fetch --no-tags --depth=1 origin "${UPDATE_BRANCH}"
+            PENDING_VERSION="$(git show FETCH_HEAD:scripts/cef_version.sh | sed -n 's/^readonly CEF_VERSION="\([^"]*\)"$/\1/p')"
+            echo "Open update PR #${PENDING_PR} carries CEF ${PENDING_VERSION:-<unknown>}"
+            if [[ "${PENDING_VERSION}" == "${LATEST_VERSION}" ]]; then
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+              echo "::notice::CEF ${LATEST_VERSION} is already pending in #${PENDING_PR}; skipping rebuild (dispatch with force=true to rebuild)."
+              exit 0
+            fi
+          fi
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Install CI dependencies
+        if: steps.versions.outputs.changed == 'true'
+        run: ./scripts/install_ci_dependencies.sh
+
+      - name: Show toolchain
+        if: steps.versions.outputs.changed == 'true'
+        run: |
+          xcodebuild -version
+          swift --version
+          python3 --version
 
       - name: Update tracked CEF version
         if: steps.versions.outputs.changed == 'true'
@@ -136,4 +168,21 @@ jobs:
             echo "Closing superseded PR #${number}"
             gh pr close "${number}" --repo "${GITHUB_REPOSITORY}" --delete-branch \
               --comment "Superseded by #${CURRENT_PR}; the update workflow now maintains a single PR on \`automation/update-cef\`."
+          done
+
+      # PRs opened/updated with GITHUB_TOKEN don't trigger pull_request workflows,
+      # but workflow_dispatch is an allowed exception, so run CI and CodeQL directly
+      # on the update branch. The resulting check runs attach to the PR's head commit.
+      - name: Dispatch CI and CodeQL on the update branch
+        if: >-
+          steps.versions.outputs.changed == 'true' &&
+          (steps.cpr.outputs.pull-request-operation == 'created' ||
+           steps.cpr.outputs.pull-request-operation == 'updated')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
+        run: |
+          for workflow in ci.yml codeql.yml; do
+            echo "Dispatching ${workflow} on automation/update-cef (${HEAD_SHA})"
+            gh workflow run "${workflow}" --repo "${GITHUB_REPOSITORY}" --ref automation/update-cef
           done
