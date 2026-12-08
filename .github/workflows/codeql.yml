@@ -6,6 +6,9 @@ on:
       - main
       - "codex/**"
   pull_request:
+  # Dispatched by update-cef.yml for automation/update-cef PRs, whose GITHUB_TOKEN-authored
+  # pull_request runs would otherwise wait for maintainer approval.
+  workflow_dispatch:
   schedule:
     - cron: "41 17 * * 1"
 
