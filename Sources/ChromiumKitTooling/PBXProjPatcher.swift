@@ -155,7 +155,8 @@ enum PBXProjPatcher {
         targetBlockRange: Range<String.Index>,
         from contents: String
     ) -> String {
-        let pattern = #"(?m)^\s*\#(identifier) /\* .*? \*/,\n"#
+        let escapedIdentifier = NSRegularExpression.escapedPattern(for: identifier)
+        let pattern = #"(?m)^\s*\#(escapedIdentifier) /\* .*? \*/,\n"#
         guard let regex = try? NSRegularExpression(pattern: pattern) else {
             return contents
         }
@@ -289,9 +290,10 @@ enum PBXProjPatcher {
     }
 
     private static func findObjectBlock(identifier: String, in contents: String) throws -> Range<String.Index> {
+        let escapedIdentifier = NSRegularExpression.escapedPattern(for: identifier)
         guard
             let definitionRegex = try? NSRegularExpression(
-                pattern: #"(?m)^\s*\#(identifier) /\* .*? \*/ = \{\s*$"#
+                pattern: #"(?m)^\s*\#(escapedIdentifier) /\* .*? \*/ = \{\s*$"#
             ),
             let match = definitionRegex.firstMatch(
                 in: contents,
